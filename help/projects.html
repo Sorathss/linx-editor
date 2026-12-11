@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The project reader – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>The project reader</h1>
+<p>The project reader reads a whole folder file by file, following the links between files: LyX includes, LaTeX <code>\input</code> and <code>\include</code>, bibliographies, Markdown links and Lean imports. It is for reading; it doesn’t edit.</p>
+<h2 id="open">Open a project</h2>
+<ul><li><strong>iPhone and iPad:</strong> on the launch screen, tap <strong>Open… ▸ Open Project</strong>.</li><li><strong>Mac:</strong> choose <strong>File ▸ Open Project…</strong>. A project opens in a window of its own.</li><li><strong>From a document:</strong> <strong>Browse Project</strong> in the Export menu opens the reader at that file. (If Linx Editor can’t read the folder yet, the menu offers <strong>Open Project…</strong> instead.)</li></ul>
+<p>In the picker:</p>
+<ul><li><strong>Choose Folder…</strong> opens a folder on your device: a repository cloned with a Git app, or a copy. Nothing is downloaded.</li><li><strong>Download a Repository</strong> fetches a whole public repository from GitHub, GitLab, Codeberg or Bitbucket in one download, at its latest commit or the branch the link names. See <a href="#download">below</a>.</li><li><strong>Paper from arXiv</strong> downloads a paper’s source. See <a href="arxiv.html">Papers from arXiv</a>.</li><li><strong>Recent</strong> projects and <strong>Downloaded Repositories</strong> are listed for opening again.</li></ul>
+<h2 id="navigate">Find your way</h2>
+<ul><li>The start page lists <strong>Start Here</strong>: the README, and the documents no other file includes or links to. Projects with a README can show it under <strong>About</strong>; <strong>Contents</strong> lists the files.</li><li>Above each file, a bar shows the files it links to, and the ones that link to it (<strong>Imported by</strong>, <strong>Referenced by</strong>). Tap one to go there.</li><li><strong>Back</strong> and <strong>Forward</strong> (⌘[ and ⌘]) go through the files you’ve read.</li><li><strong>Go To</strong> (⇧⌘O) searches file names, and in Lean projects also declarations.</li></ul>
+<h2 id="open-file">Open a file on its own</h2>
+<p><strong>Open as Document</strong> opens the file you are reading as an ordinary document, where you can edit it and see its preview.</p>
+<h2 id="ask">Ask about the project</h2>
+<p>With Apple Intelligence, <strong>Ask AI</strong> in the reader answers questions about the whole project; the reader follows the files it reads. See <a href="ai.html#ask-ai">Ask AI</a>.</p>
+<h2 id="download">Download a repository</h2>
+<ol><li>In the picker, paste the repository’s link under <strong>Download a Repository</strong>.</li><li>Tap <strong>Download</strong>.</li></ol>
+<p>The repository is unpacked on your device and opens in the reader. Files you changed on your device are kept when you download it again.</p>
+<h2 id="lean">Lean projects</h2>
+<p>The reader has extra tools for Lean projects: the main results from <code>formalization.yaml</code> on the start page, <strong>Declarations</strong> with what each one uses, <strong>Download Imported Modules</strong> for the mathlib modules the project imports, and <strong>Export as Book…</strong> to write modules as a PDF, EPUB or Word book. See <a href="lean.html#projects">Lean files and their tools</a>.</p>
+<nav class="help-pager"><a href="repositories.html">← Online repositories</a><a href="index.html">Linx Editor Help</a><a href="arxiv.html">Papers from arXiv →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

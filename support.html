@@ -13,11 +13,14 @@
 <header class="site">
   <img src="linx-logo.svg" alt="">
   <a href="./">Linx Editor</a>
-  <nav><a href="./">Home</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+  <nav><a href="./">Home</a><a href="help/">Help</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
 </header>
 
 <h1>Support</h1>
 <p class="lead">Questions, problems or suggestions are welcome.</p>
+
+<h2 id="help">Help</h2>
+<p>The <a href="help/">Linx Editor Help</a> explains how to write, typeset, export and read documents. The same help is in the app, and works without an internet connection: Settings → Linx Editor Help, Help → Linx Editor Help (⌘?) on a Mac, and More… → Linx Editor Help on the start screen of iPhone and iPad.</p>
 
 <h2>Contact</h2>
 <p>Open an issue at <a href="https://github.com/Sorathss/linx-editor/issues">github.com/Sorathss/linx-editor/issues</a> (a free GitHub account is needed). If a document doesn't open or typeset as expected, describe what happens and, if you can, attach a small document that shows it. Please remove anything private from it first.</p>
@@ -33,7 +36,7 @@
 <h2>Common questions</h2>
 
 <h3>Does Linx Editor need an internet connection?</h3>
-<p>No. Linx Editor typesets on your device and includes the TeX files most documents need.</p>
+<p>No. Linx Editor typesets on your device and includes the TeX files most documents need. It connects only when you ask it to: to open a repository, look up a reference, download an arXiv paper, the day's arXiv announcements or a missing TeX package, or hand a question to another AI assistant.</p>
 
 <h3>The preview says a package is missing</h3>
 <p>A few TeX packages can't be included because of their licence, for example pgfplots and mathrsfs. Turn on Settings → “Download missing TeX packages” and Linx Editor downloads what the document needs; the first time needs an internet connection.</p>
@@ -42,13 +45,25 @@
 <p>Opening a document gives Linx Editor access to that file only. When the preview asks for access to the document's folder, allow it once and Linx Editor remembers it. EPS and PostScript images can't be typeset on the device; convert them to PDF or PNG.</p>
 
 <h3>Which files can I open?</h3>
-<p>LyX documents (.lyx) from LyX 2.4 to 2.6, Word documents (.docx), EPUB books, Lean files, Markdown (.md) and LaTeX (.tex). Documents from LyX 2.4 and 2.5 are upgraded when opened and saved in the LyX 2.6 format. Word, EPUB and Lean files open as documents and are never changed; to keep your edits, save a LyX copy.</p>
+<p>LyX documents (.lyx) from LyX 1.2 to 2.6, LaTeX (.tex, as a document or as source), Word (.docx), OpenDocument (.odt), EPUB books, PDFs (viewed, or turned into a document with Edit as Document), Markdown (.md), Lean files and projects, MathML (.mml), plain text and RTF. LyX documents are saved for LyX 2.5 by default (Settings → Saving). Imported files are never changed; to keep your edits, save a LyX copy.</p>
 
 <h3>Which formats can I export?</h3>
-<p>PDF, Word (.docx), EPUB, HTML, LaTeX (.tex, with images in a .zip) and Markdown, from the Export menu.</p>
+<p>PDF, Word (.docx, with editable equations), OpenDocument (.odt), EPUB, HTML, LaTeX (.tex, with images in a .zip), Markdown, MathML (.mml), plain text and RTF, from the Export menu.</p>
 
 <h3>How do I draw a graph or a chart?</h3>
 <p>Use Insert → Graph for curves (y = f(x), parametric, polar, or a list of points) and Insert → Chart for bar, line and pie charts of a table you type or paste from a spreadsheet. Formulas can be written in LaTeX (<code>\frac{1}{x}</code>, <code>\sin^2 x</code>) or calculator style (<code>sin(x)^2</code>). If a calculation takes long, tap Cancel.</p>
+
+<h3>How do I ask Apple Intelligence about a document?</h3>
+<p>Select text and choose Explain, or open Ask AI from a document's toolbar to ask about the whole document or project, typed or by voice. Answers come from Apple Intelligence on your device. It needs a device with Apple Intelligence turned on; without it, Explain can hand your question to another assistant you choose. See <a href="help/ai.html">Explain with AI and Ask AI</a>.</p>
+
+<h3>How do I open a document from GitHub?</h3>
+<p>On iPhone and iPad, tap More… → Open Online Repository on the start screen; on a Mac, choose File → Open Online Repository…. Paste the link to a public repository on GitHub, GitLab, Codeberg or another Gitea or Forgejo server, Bitbucket or Azure DevOps. To read a whole project, such as a Lean library, use Open Project → Download a Repository. See <a href="help/repositories.html">Online repositories</a>.</p>
+
+<h3>How do I copy a formula into Word or Pages?</h3>
+<p>Open the formula and tap Copy MathML, then paste it into Word, Pages, Keynote or a web editor as an equation. To bring a formula in, copy it as MathML (from Wikipedia, a MathJax page or Word) and choose Insert → Paste as Formula. See <a href="help/formulas.html">Formulas</a>.</p>
+
+<h3>Where is Settings?</h3>
+<p>On iPad, the gear button in a document's toolbar; on iPhone, the More button → Export menu → Settings; on a Mac, Linx Editor → Settings.</p>
 
 <h3>What are tips?</h3>
 <p>Linx Editor has no ads, subscriptions or accounts. Settings → Tip Jar lets you leave a tip if the app is useful to you. Tips don't unlock anything.</p>

@@ -49,6 +49,18 @@ li { margin: 0.25rem 0; }
 .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 footer { border-top: 1px solid var(--rule); margin-top: 3rem; padding-top: 1rem; font-size: 0.85rem; color: var(--muted); }
 footer a { color: var(--muted); }
+/* Help pages, generated from the app's help (help/) */
+.help-contents { list-style: none; padding-left: 0; }
+.help-contents li { margin: 0.6rem 0; }
+.help-contents span { color: var(--muted); font-size: 0.95rem; }
+body.help table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+body.help th, body.help td { text-align: left; vertical-align: top; padding: 0.4rem 0.75rem 0.4rem 0; border-bottom: 1px solid var(--rule); }
+body.help code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; }
+body.help pre { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 0.6rem 0.8rem; overflow-x: auto; }
+aside.note { background: var(--card); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 8px; padding: 0.1rem 1rem; margin: 1rem 0; }
+.figure img { max-width: 100%; height: auto; border-radius: 8px; }
+nav.help-pager { margin: 2.5rem 0 0; width: 100%; justify-content: space-between; flex-wrap: wrap; }
+nav.help-pager a { color: var(--accent); }
 @media (max-width: 30rem) {
   header.site { flex-wrap: wrap; }
   nav { margin-left: 0; width: 100%; }

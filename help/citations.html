@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citations and bibliographies – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Citations and bibliographies</h1>
+<p>Linx Editor uses BibTeX databases (<code>.bib</code> files), the same as LyX and LaTeX. References are typeset offline.</p>
+<h2 id="bibliography">Add a bibliography</h2>
+<ol><li>Put the cursor at the end of the document and choose <strong>Insert ▸ Bibliography</strong>.</li><li>Choose the <code>.bib</code> files to use. The list shows the files in the document’s folder; <strong>Add .bib File…</strong> adds one from elsewhere (it is copied into the document’s folder). If Linx Editor can only see the document, tap <strong>Allow Access to the Folder…</strong> first.</li><li>Choose the <strong>Style</strong>: plain, unsrt, alpha, abbrv, ieeetr, IEEEtran, apalike, or natbib’s and biblatex’s styles.</li><li>Under <strong>List</strong>, print only the references you cite, or all of them. <strong>Add to Table of Contents</strong> lists the bibliography there.</li></ol>
+<p>The references in the files are listed below; tap one to edit it.</p>
+<h2 id="add">Add references</h2>
+<p>In the bibliography’s editor:</p>
+<ul><li><strong>Look Up and Add</strong>: type a DOI or an arXiv ID and tap the button. Linx Editor asks doi.org or arXiv for the entry and adds it. Only the identifier is sent, and only when you tap.</li><li><strong>New Reference…</strong>: fill in the fields for its type (article, book, …); the preview shows how it will be printed.</li><li><strong>Paste BibTeX…</strong>: paste entries copied from a website or a reference manager.</li><li><strong>Import from a Link…</strong>: a <code>.bib</code> file on the web or on GitHub, or a public Zotero group library.</li></ul>
+<p>Keys that are already used get a new key. Only the entry you change is rewritten in the <code>.bib</code> file, so the rest of the file stays as it was.</p>
+<h2 id="cite">Cite</h2>
+<ol><li>Choose <strong>Insert ▸ Citation</strong>.</li><li>Search by author, title, year or key, and tick the references to cite.</li><li>Optionally add text before (such as <em>see</em>) and after (such as <em>p. 12</em>).</li></ol>
+<h2 id="engines">Citation styles and engines</h2>
+<p><strong>Document Settings ▸ Citations</strong> chooses how citations are made: basic BibTeX, natbib (author–year or numbers), biblatex (with its style), or biblatex with natbib’s commands. You can also have <strong>separate bibliographies</strong> per part, chapter, section or child document.</p>
+<p>biblatex documents are typeset with BibTeX as their back end, since the built-in engine has no Biber; they look as biblatex draws them.</p>
+<h2 id="exports">In Word, EPUB, HTML and Markdown</h2>
+<p>These formats can’t run BibTeX, so Linx Editor writes the reference list out in the chosen style, with each citation linked to its entry. It is close to BibTeX’s output, though not always identical.</p>
+<nav class="help-pager"><a href="notes-figures.html">← Notes, figures and cross-references</a><a href="index.html">Linx Editor Help</a><a href="document-settings.html">Templates and Document Settings →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

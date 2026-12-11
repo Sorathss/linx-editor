@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean files and their tools – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Lean files and their tools</h1>
+<p>Linx Editor reads Lean 4 files as documents, so that a formalization can be read like a paper. It doesn’t run Lean: everything is read from the text.</p>
+<h2 id="read">Read a Lean file</h2>
+<p>Open a <code>.lean</code> file like any document. Linx Editor shows:</p>
+<ul><li>documentation comments as text, the file’s first heading as its title;</li><li>each theorem with its statement first, typeset as a formula where the notation allows (logic, sets, arithmetic, norms, integrals, sums, limits and other mathlib notation);</li><li>under <strong>Proof.</strong>, an outline of the proof’s steps (<code>have</code>, <code>obtain</code>, <code>calc</code>, cases), folded until you open it;</li><li>the Lean code itself, folded;</li><li>long generated names also as words.</li></ul>
+<p>The <code>.lean</code> file is never changed. To keep notes or edits, use <strong>Save as LyX Document</strong>.</p>
+<p><strong>Settings ▸ Lean Files</strong> chooses what is translated: documentation, formulas, each family of mathlib notation, proof outlines, folding and names. <strong>Translate Everything</strong> turns it all back on.</p>
+<h2 id="tools">The Lean menu</h2>
+<p>A Lean file’s toolbar has a <strong>Lean</strong> menu (the shield) with:</p>
+<ul><li><strong>Trust Check</strong>: looks for <code>sorry</code>, <code>axiom</code>, <code>native_decide</code>, <code>implemented_by</code>, <code>@[extern]</code> and options that skip the kernel’s checks, in <strong>This File</strong> or in all the project’s files. <strong>Include Dependency Modules</strong> also checks mathlib and other packages on your device; their findings are marked as from a dependency.</li><li><strong>Path to a Theorem</strong>: choose a theorem to see the declarations it rests on, step by step. Tap one for its statement, documentation and what it uses; <strong>Show in Document</strong> goes to it.</li><li><strong>Browse Project</strong>: the <a href="projects.html">project reader</a>, at this file.</li></ul>
+<p>The trust check and the path are text-level: names are matched without Lean’s elaborator, so they are approximate. They can’t see what tactics, notation or files outside the project do.</p>
+<h2 id="download">Beyond this device</h2>
+<p>When a path leads into modules that aren’t on your device (usually mathlib), <strong>Beyond This Device</strong> lists them. <strong>Download the Missing Modules</strong> fetches them from GitHub, at the versions the project pins, so the path can continue. Downloads are capped and can be cancelled.</p>
+<h2 id="companion">Companion paper</h2>
+<p>From the path, <strong>Export PDF…</strong> or <strong>Export EPUB…</strong> writes a companion paper: the theorem and the declarations it rests on, with typeset statements, proof outlines and the trust check.</p>
+<h2 id="explain">Explain in words</h2>
+<p>With <strong>Settings ▸ Lean Files ▸ Explain Lean statements in words</strong> (off by default) and Apple Intelligence, a declaration in the path can be explained in plain language (<strong>Explain in Words</strong>). The explanation is written on your device by a small model and can be wrong: the statement is what Lean checked.</p>
+<h2 id="projects">Lean projects</h2>
+<p>When the file is in a project (a folder with <code>lean-toolchain</code>, <code>lakefile</code> or <code>lake-manifest.json</code>, or a repository copy), the tools read the whole project. In <a href="projects.html">the project reader</a> a Lean project also has:</p>
+<ul><li>a start page with the README and the main results from <code>formalization.yaml</code>, linked to their declarations, and the Lean and mathlib versions;</li><li><strong>Declarations</strong>: each declaration’s statement and what it uses;</li><li><strong>Download Imported Modules</strong>: the mathlib modules the project imports, at its pinned versions;</li><li><strong>Export as Book…</strong>: a set of modules (one and its imports, a folder, or all) as a PDF, EPUB or Word book, one chapter per module.</li></ul>
+<p>The project’s index is kept on your device, so it opens again in seconds.</p>
+<nav class="help-pager"><a href="arxiv.html">← Papers from arXiv</a><a href="index.html">Linx Editor Help</a><a href="ai.html">Explain with AI and Ask AI →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

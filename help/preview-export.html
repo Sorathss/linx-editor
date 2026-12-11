@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The preview and export – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>The preview and export</h1>
+<h2 id="preview">The preview</h2>
+<p>Switch to <strong>Preview</strong>, or <strong>Editor and Preview</strong> on iPad and Mac, to see the typeset PDF. Linx Editor typesets on your device with its own TeX engine; no internet connection is needed.</p>
+<ul><li>The preview updates about a second after you stop typing.</li><li>The first typesetting after the app starts takes a little longer.</li><li>In <strong>Preview</strong>, zoom with a pinch, with the zoom buttons in the corner of the preview, or with <strong>Zoom In</strong> (⌘+), <strong>Zoom Out</strong> (⌘−) and <strong>Zoom to Fit</strong> (⌘0) in the View menu. Tap the percentage between the buttons to fit the page to the width again. A PDF opened without converting it zooms the same way. In <strong>Editor and Preview</strong> the preview stays fitted to its width, so it keeps in step with the editor.</li><li>Problems appear in a strip above the preview, such as a missing child document or picture. You can close the strip when the missing files are expected.</li><li>When a document needs a TeX package that isn’t included, the preview offers <strong>Download Missing Packages</strong>. See <a href="settings.html#packages">TeX packages</a>.</li></ul>
+<h2 id="export">Export</h2>
+<p>Open the <strong>Export</strong> menu (the share icon in the toolbar) and choose a format. Linx Editor asks where to save the file.</p>
+<table><thead><tr><th>Format</th><th>What you get</th></tr></thead><tbody><tr><td><strong>Export PDF…</strong></td><td>The typeset document, the same as the preview</td></tr><tr><td><strong>Export Word Document…</strong></td><td>A <code>.docx</code> file with Word styles, numbered headings, and formulas as editable Word equations</td></tr><tr><td><strong>Export OpenDocument…</strong></td><td>An <code>.odt</code> file for LibreOffice and other office suites, with formulas as editable formula objects</td></tr><tr><td><strong>Export RTF…</strong></td><td>An <code>.rtf</code> file for TextEdit, Pages and Word, with styles, footnotes and pictures, and formulas as LaTeX text</td></tr><tr><td><strong>Export Plain Text…</strong></td><td>A UTF-8 <code>.txt</code> file with formulas as LaTeX and footnotes at the end</td></tr><tr><td><strong>Export EPUB…</strong></td><td>An e-book for Books and other readers, with formulas in MathML and pop-up footnotes</td></tr><tr><td><strong>Export HTML…</strong></td><td>One web page with its pictures inside, in light and dark appearance</td></tr><tr><td><strong>Export LaTeX…</strong></td><td>A <code>.tex</code> file for other TeX installations; a <code>.zip</code> with the pictures when there are any</td></tr><tr><td><strong>Export Markdown…</strong></td><td>Markdown with <code>$…$</code> formulas; a <code>.zip</code> with the pictures when there are any</td></tr><tr><td><strong>Export MathML…</strong></td><td>A <code>.mml</code> file with only the document’s formulas, each with its LaTeX (see <a href="formulas.html#mml">MathML files</a>)</td></tr></tbody></table>
+<p><strong>Share PDF</strong> (while the preview is shown) sends the current PDF to another app, AirDrop, Mail or the printer.</p>
+<h2 id="fidelity">What each format keeps</h2>
+<ul><li><strong>Word and OpenDocument</strong> keep styles, lists, tables with merged cells, footnotes, notes (as comments), figures with numbered captions, cross-references, links, citations with a reference list, and the table of contents. Formulas Word can’t express, TeX code that draws, and graphs become pictures. What doesn’t fit (running headers, child documents) is listed after the export.</li><li><strong>RTF</strong> keeps styles, emphasis, lists, tables with merged cells, footnotes, notes (as comments), links and pictures. Formulas are written as their LaTeX source in the character style “LaTeX Formula”, because TextEdit, Pages and Word share no formula format in RTF; Linx Editor reads them back as formulas.</li><li><strong>Plain text</strong> keeps the words: numbered headings, list markers, formulas as LaTeX, footnotes as <code>[1]</code> with the notes at the end, and tables as aligned columns. Formatting, pictures (their file names are shown) and notes are left out, as the list after the export says.</li><li><strong>EPUB and HTML</strong> keep the structure, cross-references, footnotes and citations; formulas become MathML.</li><li><strong>Markdown</strong> leaves out what it can’t hold: page breaks, TeX code, merged cells and document settings, with a note.</li><li><strong>LaTeX</strong> is written for pdfLaTeX, so it works in most TeX installations.</li><li><strong>MathML</strong> keeps only the formulas, one per row; the rest of the document is left out.</li></ul>
+<h2 id="embed">The LyX document inside a PDF</h2>
+<p>With <strong>Settings ▸ Include the LyX document in exported PDFs</strong>, an exported PDF also carries the document and its pictures as attached files. Opening that PDF in Linx Editor gives back the document. The PDF is larger, and whoever receives it can read the document’s source, notes included.</p>
+<h2 id="master">Documents made of several files</h2>
+<p>A child document that belongs to a master document shows <strong>Typeset with <em>master</em></strong> in the Export menu. With it on, the preview and the PDF export typeset the whole master, with the child’s unsaved changes. See <a href="lyx.html#master">Master and child documents</a>.</p>
+<nav class="help-pager"><a href="pictures.html">← Drawings, photos and scans</a><a href="index.html">Linx Editor Help</a><a href="other-formats.html">Opening Word, EPUB, Markdown, LaTeX and PDF files →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

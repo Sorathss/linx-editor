@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working with LyX – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Working with LyX</h1>
+<p>Linx Editor opens, edits and saves LyX documents, so a document can go back and forth between your devices and LyX on a computer. It is an independent app, not made by the LyX project.</p>
+<h2 id="versions">LyX versions</h2>
+<ul><li><strong>Opens:</strong> documents from LyX 1.2 to LyX 2.6. Documents from LyX 1.2 to 2.4 are upgraded when opened, with a banner saying so.</li><li><strong>Saves:</strong> for <strong>LyX 2.5</strong> by default, because LyX 2.6 is still in development. The little that only LyX 2.6 has (such as the Code style) is converted or left out, with a note.</li><li><strong>Settings ▸ LyX format</strong> switches to saving for LyX 2.6.</li><li>A file already in the LyX 2.6 format stays in it when saved; a banner says so.</li></ul>
+<p>To save one copy for the other version, use <strong>Save As LyX 2.5…</strong> (or 2.6) in the Export menu on iPhone and iPad, or <strong>File ▸ Save a Copy as LyX 2.5…</strong> on the Mac.</p>
+<aside class="note"><p><strong>Keep the original of an older file.</strong> Saving an upgraded file writes the newer format, which older LyX versions can’t open. To keep the original, duplicate it first (in Files or the Finder, or with Duplicate in the title menu).</p></aside>
+<h2 id="kept">What is kept</h2>
+<p>Anything Linx Editor doesn’t edit, such as settings it has no control for, insets it shows as placeholders, or TeX code, is kept exactly as it was. Opening and saving a LyX document without changes gives back the same file.</p>
+<h2 id="master">Master and child documents</h2>
+<p>A large document can be split into a master document that includes child documents (LyX’s Include and Input).</p>
+<ul><li>The master’s preview and PDF typeset all its children, with the master’s settings. Tap an included file’s placeholder to open the child.</li><li>A child finds its master by its master setting, or as a LyX file next to it or one folder up that includes it. Its Export menu then has <strong>Typeset with <em>master</em></strong>: on, the preview and PDF export show the whole master with the child’s unsaved changes; off, the child alone.</li><li>The <strong>Outline</strong> of a master or child goes through all the children; choosing a heading in another child opens it.</li></ul>
+<p>Warnings about missing children or cycles appear above the preview.</p>
+<h2 id="review">Notes and track changes</h2>
+<p>LyX’s notes, comments and tracked changes are shown and kept. See <a href="review.html">Track changes and review</a>.</p>
+<nav class="help-pager"><a href="other-formats.html">← Opening Word, EPUB, Markdown, LaTeX and PDF files</a><a href="index.html">Linx Editor Help</a><a href="review.html">Track changes and review →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

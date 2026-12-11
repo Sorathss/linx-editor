@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulas – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Formulas</h1>
+<p>Formulas are written in LaTeX and shown typeset in your text. You don’t need to know much LaTeX to start: templates, a symbol palette and symbol drawing write it for you.</p>
+<h2 id="add">Add a formula</h2>
+<ol><li>Tap the paragraph where the formula should go and put the cursor there.</li><li>Choose <strong>Insert ▸ Formula</strong> (⇧⌘M with a keyboard).</li><li>Type the LaTeX, for example <code>x^2 + y^2 = r^2</code> or <code>\frac{a}{b}</code>, and tap <strong>Done</strong>.</li></ol>
+<p>To change a formula later, tap it. The formula editor opens with its LaTeX.</p>
+<h2 id="editor">The formula editor</h2>
+<ul><li><strong>Kind</strong>: <strong>Inline</strong> sits in the line of text; <strong>Display</strong> stands on a line of its own. Environments such as <code>\begin{align} … \end{align}</code> can be used directly in display mode.</li><li><strong>Preview</strong> shows the formula typeset a moment after you stop typing, or LaTeX’s error message when it doesn’t typeset.</li><li><strong>Explain Formula</strong>, under the preview, explains the whole formula in plain language (see <a href="ai.html#explain">Explain with AI</a>).</li><li><strong>Delete Formula</strong> removes it.</li></ul>
+<p>Paragraphs you aren’t editing show their formulas typeset, as in the PDF. To see the LaTeX everywhere instead, turn off <strong>Settings ▸ Show formulas typeset</strong>.</p>
+<h2 id="templates">Templates and symbols</h2>
+<p>Above the LaTeX field are four buttons:</p>
+<ul><li><strong>Templates</strong>: fractions and roots, superscripts and subscripts, sums and integrals, brackets, matrices of any size (<strong>Insert Matrix</strong>), cases and aligned equations, accents and letter styles. A template leaves empty fields to fill in.</li><li><strong>Symbols</strong>: Greek letters, operators, relations, arrows and more, in eight groups.</li><li><strong>Draw</strong>: draw a symbol and pick it (below).</li><li><strong>Assistant</strong>: describe a formula in words (only with Apple Intelligence; below).</li></ul>
+<p>Under the LaTeX field, a bar moves through the formula:</p>
+<table><thead><tr><th>Button</th><th>Keyboard</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Previous Field</strong> / <strong>Next Field</strong></td><td>⇧Tab / Tab, or ⌥⌘← / ⌥⌘→</td><td>Moves to the previous or next group, template field or matrix cell</td></tr><tr><td><strong>Select Larger Part</strong></td><td>⌥⌘↑</td><td>Selects the group around the selection</td></tr><tr><td><strong>Add Row</strong> / <strong>Add Column</strong></td><td></td><td>Adds a row or column to the matrix or alignment the cursor is in</td></tr></tbody></table>
+<h2 id="draw">Draw a symbol</h2>
+<p>When you know what a symbol looks like but not its LaTeX command:</p>
+<ol><li>In the formula editor, tap <strong>Draw</strong>.</li><li>Draw a symbol, or a whole formula, in the area with Apple Pencil, a finger, a trackpad or a mouse.</li><li>For a symbol, tap one of the five best matches to insert its command. For a formula, tap one of up to three readings to insert its LaTeX. <strong>Undo</strong> takes back the last stroke or erasing, and <strong>Clear</strong> starts again.</li></ol>
+<p>To fix part of a drawing, switch to the eraser with the pencil and eraser switch at the top left of the drawing area, and rub out what you don’t want: a stroke cut in two becomes two strokes. Switch back to the pencil to draw again. With Apple Pencil you can also double-tap or squeeze the Pencil, when it is set to switch to the eraser (Settings › Apple Pencil).</p>
+<p>A formula can have superscripts and subscripts, fractions, square roots, parentheses, and sums and integrals with limits above and below. Leave a little space between symbols and check the result: hurried handwriting and deeply nested formulas can need a correction.</p>
+<p>If a symbol is read wrong, tap it in the row under the drawing: its strokes light up and its other guesses appear. Pick the right one, tap <strong>Type…</strong> to enter its LaTeX yourself (such as <code>\alpha</code>), or tap <strong>Erase</strong> to remove a stray mark. The readings change to match. Where Apple Intelligence is available, it suggests the reading that makes the most sense as a formula, marked with ✨, choosing only among the symbols’ guesses. With text around the formula in your document, it also reads that text and can add one or two readings of its own that fit it, after the others and also marked with ✨. Check them against your drawing.</p>
+<p>Recognition runs on your device; drawings are neither kept nor sent anywhere. It knows about 370 symbols, those that typeset without extra packages.</p>
+<h2 id="assistant">The formula assistant</h2>
+<p>Where Apple Intelligence is available and turned on, the <strong>Assistant</strong> panel can:</p>
+<ul><li><strong>Write LaTeX</strong> for a formula you describe, such as “the integral of x squared from 0 to 1”;</li><li><strong>Suggest a description</strong> from the text around the formula in your document: tap one to put it in the field, change it if you like, then tap <strong>Write LaTeX</strong>;</li><li><strong>Explain Formula</strong> in plain language: the whole formula or the part you selected.</li></ul>
+<p>It runs on your device with Apple’s on-device model. Check what it writes: the model can make mistakes. Turn it off in <strong>Settings ▸ Formula assistant</strong>. See also <a href="ai.html#explain">Explain with AI</a>, which works on any passage.</p>
+<h2 id="mathml">MathML</h2>
+<p>MathML is the formula format of web pages, e-books, Word and many maths programs. Linx Editor converts between MathML and LaTeX.</p>
+<ul><li><strong>Copy a formula</strong>: in the formula editor, tap <strong>Copy MathML</strong> or <strong>Copy LaTeX</strong>. In a paragraph you’re editing, you can also long-press a formula’s button above the text (on the Mac, right-click it). Copied MathML pastes as an equation into Word, Pages, Keynote and web editors that understand MathML; it carries the LaTeX too, so pasting it back into Linx Editor gives the same formula. Copy LaTeX gives the LaTeX without <code>$</code> or <code>\[</code>, for Wikipedia, MathJax editors and LaTeX documents.</li><li><strong>Paste a formula</strong>: copy a formula as MathML in another app (from a MathJax formula’s menu on a web page, from Wikipedia or from Word), then choose <strong>Insert ▸ Paste as Formula</strong> (⌃⌘V). In the formula editor, tap <strong>Paste</strong>, or paste or type MathML into the LaTeX field: it becomes LaTeX. MathML pasted as text into a paragraph becomes formulas too.</li><li><strong>See the MathML</strong>: in the formula editor, open <strong>Show MathML</strong>. A note lists the LaTeX commands that have no MathML form; they’re written as text.</li></ul>
+<h2 id="mml">MathML files</h2>
+<p>Linx Editor opens MathML files (<code>.mml</code>) as documents, with each formula typeset on a line of its own. Saving writes MathML again, with only the formulas: text, pictures and equation numbers aren’t kept, as the note at the top of the document says. To keep everything, tap <strong>Save as LyX Document</strong> in that note. Several formulas are saved as a MathML table with one formula per row, which Linx Editor reads back as separate formulas.</p>
+<p>To save the formulas of any document as a MathML file, choose <strong>Export ▸ Export MathML…</strong>. Formulas with commands that have no MathML form are listed after the export.</p>
+<h2 id="numbered">Numbered equations and references</h2>
+<p>To refer to an equation, give it a label with <code>\label{eq:heat}</code> inside a display formula, then insert a cross-reference to it. See <a href="notes-figures.html#references">Cross-references</a>.</p>
+<h2 id="errors">Formulas that don’t typeset</h2>
+<p>A formula that LaTeX can’t typeset stays as LaTeX in the editor, and the formula editor shows the error. Common causes:</p>
+<ul><li>a brace <code>{</code> or <code>}</code> missing;</li><li>a command from a package the document doesn’t load: add <code>\usepackage{…}</code> in <strong>Document Settings ▸ LaTeX Preamble</strong>;</li><li>a typo in a command name.</li></ul>
+<p>The rest of the document still typesets.</p>
+<nav class="help-pager"><a href="writing.html">← Paragraphs, styles and text formatting</a><a href="index.html">Linx Editor Help</a><a href="tables.html">Tables →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

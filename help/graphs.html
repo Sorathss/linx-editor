@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graphs and charts – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Graphs and charts</h1>
+<p>Linx Editor draws graphs of functions and charts of data itself, on your device. They are saved as TikZ drawing code, so they typeset with your document’s fonts and open in LyX and LaTeX too.</p>
+<h2 id="graph">Draw a graph</h2>
+<ol><li>Choose <strong>Insert ▸ Graph</strong>.</li><li><p>Under <strong>Curve 1</strong>, choose the <strong>Type</strong> and type the formula:</p><ul><li><strong>y = f(x)</strong>: for example <code>\sin x</code>, <code>x^2</code> or <code>\frac{1}{x}</code>;</li><li><strong>Parametric</strong>: x(t) and y(t), with t <strong>from</strong> and <strong>to</strong>;</li><li><strong>Polar r(θ)</strong>: r as a function of θ;</li><li><strong>Equation in x and y</strong>: for example <code>x^2 + y^2 = 4</code>;</li><li><strong>Points</strong>: a list of coordinates.</li></ul></li><li><strong>Add Curve</strong> draws more curves on the same axes.</li><li>Tap <strong>Done</strong>.</li></ol>
+<p>Formulas can be written as LaTeX (<code>\frac{1}{x}</code>, <code>\sin^2 x</code>, <code>\sqrt[3]{x}</code>, <code>\sum_{k=1}^{n} …</code>) or calculator style (<code>sin(x)^2</code>, <code>2x</code>). Ranges accept expressions such as <code>2\pi</code>.</p>
+<p>The curve’s <strong>Legend</strong>, line <strong>Style</strong>, colour and marks are under each curve. Under <strong>Axes</strong>: the x and y ranges (leave them on <em>auto</em> to fit the curves), axes through zero or a frame, <strong>Grid</strong>, <strong>Equal Scales</strong> and the axis titles. Under <strong>Size</strong>: the width and height in centimetres.</p>
+<h2 id="extras">Shading, points and labels</h2>
+<p><strong>Add Shading, Point or Label</strong> adds:</p>
+<ul><li><strong>Shading Under a Curve</strong>, <strong>Shading Between Two Curves</strong>, or <strong>Shading Where an Inequality Holds</strong> (such as <code>y > x^2</code>);</li><li>a <strong>Marked Point</strong>: a point you give, a point on a curve, where curves cross, or a curve’s zeros, with <strong>Show Coordinates</strong> and <strong>Dashed Lines to the Axes</strong> if you like;</li><li>a <strong>Text Label</strong> at a position, written in LaTeX.</li></ul>
+<p>The points are computed from the curves; the delete button in each section’s header removes it.</p>
+<h2 id="charts">Charts</h2>
+<p>Choose <strong>Insert ▸ Chart</strong>, then the <strong>Kind</strong>:</p>
+<ul><li><strong>Bar Chart</strong> and <strong>Line Chart</strong>: the first line holds the series names, then one line per category with its values.</li><li><strong>Pie Chart</strong>: one slice per line: a name and a value.</li><li><strong>Scatter Plot</strong>: series of points, with an optional <strong>Fitted Curve</strong>: a straight line, a parabola or an exponential. Its equation and R² appear in the legend.</li><li><strong>Histogram</strong>: values counted into bins; set the bins under <strong>Bins</strong>.</li></ul>
+<p>Type the data, <strong>Paste</strong> it from a spreadsheet, or use <strong>Import CSV File…</strong>. Commas, semicolons and tabs all work, and so do decimal commas. A header row names the series and the axis titles.</p>
+<h2 id="slow">Long calculations</h2>
+<p>Curves are calculated off the main thread. If a calculation takes more than a moment, a <strong>Cancel</strong> button appears; after 30 seconds it stops by itself. Simplify the formula or narrow the range, then try again.</p>
+<h2 id="export">In other formats</h2>
+<p>The PDF typesets graphs with the document’s fonts. Word, OpenDocument, HTML and EPUB exports include them as pictures. In LyX and LaTeX a graph is ordinary TikZ code, and Linx Editor opens it again in the graph editor.</p>
+<nav class="help-pager"><a href="document-settings.html">← Templates and Document Settings</a><a href="index.html">Linx Editor Help</a><a href="diagrams.html">Diagrams →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

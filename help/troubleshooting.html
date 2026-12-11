@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting and questions – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Troubleshooting and questions</h1>
+<h2 id="preview">The preview shows an error or doesn’t update</h2>
+<ul><li>The preview updates about a second after you stop typing, and only when something that is printed changed.</li><li>If LaTeX reports an error, the message appears above the preview. Look for a formula that doesn’t typeset (it stays as LaTeX in the editor), or TeX code you added. The error usually names the line’s text.</li><li>When an error stops part of the document, the preview still shows the rest, with a framed note where that part was left out. Letters that no font has are listed among the warnings.</li><li>A package that isn’t included: see the next question.</li></ul>
+<h2 id="packages">“This document needs …, which isn’t included with Linx Editor”</h2>
+<p>Tap <strong>Download Missing Packages</strong>. Linx Editor turns on <strong>Settings ▸ Download missing TeX packages</strong> and fetches what the document needs (an internet connection is needed once). See <a href="settings.html#packages">TeX packages</a>.</p>
+<h2 id="pictures">Pictures appear as grey boxes</h2>
+<ul><li>Tap <strong>Allow Access…</strong> in the banner above the preview, and open the document’s folder. See <a href="getting-started.html#folder-access">Access to a document’s folder</a>.</li><li>If you closed the banner, close and reopen the document to see it again.</li><li>In iCloud Drive, make sure the pictures have downloaded to this device.</li><li>EPS and PostScript images can’t be typeset on the device; convert them to PDF or PNG.</li></ul>
+<h2 id="lyx-differences">A LyX document looks different from LyX</h2>
+<p>Linx Editor typesets with XeTeX and its own set of TeX packages, so line and page breaks can differ slightly from LyX on a computer. The document itself is kept as it was: open it in LyX and it is unchanged, apart from your edits.</p>
+<p>If a document uses a LyX layout module or a local <code>.sty</code> file, keep that file next to the document.</p>
+<h2 id="lyx-version">LyX on my computer can’t open a file</h2>
+<p>The file is probably in the LyX 2.6 format, which LyX 2.5 can’t open. Use <strong>Save As LyX 2.5…</strong> (Export menu) or <strong>File ▸ Save a Copy as LyX 2.5…</strong> (Mac). To save for LyX 2.5 always, keep <strong>Settings ▸ LyX format</strong> on LyX 2.5. See <a href="lyx.html#versions">LyX versions</a>.</p>
+<h2 id="imports">My changes to a Word, EPUB or PDF file are gone</h2>
+<p>Linx Editor never changes those files. To keep your edits, use <strong>Save as LyX Document</strong> before closing. See <a href="other-formats.html#originals">The original file is never changed</a>.</p>
+<h2 id="ai">Explain or Ask AI is missing</h2>
+<p>They need Apple Intelligence: a supported device, Apple Intelligence turned on in the system’s Settings, and a supported language. Explain can still hand a question to another assistant without it. On the China mainland App Store, AI features aren’t offered. See <a href="ai.html">Explain with AI and Ask AI</a>.</p>
+<h2 id="slow">Typesetting is slow</h2>
+<p>The first preview after starting the app takes longer while the TeX engine loads. Long documents with many formulas typeset their formulas a few at a time as you scroll. Graphs with many curves can take a moment; a <strong>Cancel</strong> button appears for long calculations.</p>
+<h2 id="files">Where are my documents?</h2>
+<p>See <a href="getting-started.html#where">Where your files are</a>.</p>
+<h2 id="offline">Does Linx Editor need an internet connection?</h2>
+<p>No. Writing, typesetting and exporting work offline. Only the optional features listed in <a href="privacy.html#network">Privacy</a> use the internet.</p>
+<h2 id="lyx-project">Is Linx Editor made by the LyX project?</h2>
+<p>No. It is an independent app, written from the published documentation of the LyX file format.</p>
+<h2 id="report">Report a problem</h2>
+<p>Use <strong>Support</strong> on the Linx Editor website, or open an issue on its GitHub page. A small document that shows the problem helps a lot; please remove anything private from it first.</p>
+<nav class="help-pager"><a href="privacy.html">← Privacy</a><a href="index.html">Linx Editor Help</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening Word, EPUB, Markdown, LaTeX and PDF files – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Opening Word, EPUB, Markdown, LaTeX and PDF files</h1>
+<p>Linx Editor opens more than LyX documents. Open these files the same way as any document (see <a href="getting-started.html#open">Open a document</a>).</p>
+<h2 id="originals">The original file is never changed</h2>
+<p>Word, OpenDocument, RTF, plain text, EPUB, PDF and Lean files are shown as documents you can edit, but Linx Editor never writes to them. A banner says what the document was opened from.</p>
+<ul><li>After your first change, an <strong>Unsaved changes</strong> notice stays until you save a LyX copy.</li><li><strong>Save as LyX Document</strong> saves everything, pictures included (in a folder next to the copy).</li></ul>
+<p>Markdown files are the exception: they are saved as Markdown again (see below).</p>
+<h2 id="word">Word and OpenDocument</h2>
+<p><code>.docx</code> (Word) and <code>.odt</code> (LibreOffice, OpenOffice) files open with their headings, lists, tables with merged cells, footnotes and endnotes, comments, images, captions, cross-references and equations, which become editable LaTeX formulas. The page layout and fonts aren’t kept.</p>
+<p>If a Word document’s headings come out a level too high or too low, use <strong>Top-level headings</strong> in the banner: <strong>Sections</strong> (an article) or <strong>Chapters</strong> (a report).</p>
+<p>Old <code>.doc</code> files and password-protected documents can’t be read.</p>
+<h2 id="rtf">RTF documents</h2>
+<p><code>.rtf</code> files (TextEdit, WordPad, Word) open with their headings, lists, tables with merged cells, footnotes, comments, links and pictures. Fonts, colours, the page layout, headers and footers, and text boxes aren’t kept. Formulas from Linx Editor’s own RTF export come back as formulas. <strong>Top-level headings</strong> in the banner works as for Word.</p>
+<h2 id="text">Plain text</h2>
+<p><code>.txt</code> files open as a document. Blank lines separate paragraphs; lines wrapped to a width are joined, and short lines (addresses, verse, lists) keep their line breaks. Nothing is read as markup: <code>*</code>, <code>#</code> and <code>$</code> stay as typed. A form feed starts a new page.</p>
+<p>A file in UTF-8, or with a byte order mark, opens as it is. For any other encoding Linx Editor picks the most likely one, and the banner’s notes say which. <code>.tex</code>, <code>.md</code>, <code>.lean</code> and <code>.lyx</code> files are text too, but open as described in their own sections.</p>
+<h2 id="epub">EPUB books</h2>
+<p><code>.epub</code> books open with their chapters, notes, tables, images and formulas. The book’s own styling isn’t kept. Books protected with DRM can’t be read.</p>
+<h2 id="markdown">Markdown</h2>
+<p><code>.md</code> files open as styled documents: headings, lists (with task boxes), quotes, code, tables, images, links, footnotes and <code>$…$</code> formulas. Saving writes Markdown again, without what Markdown can’t hold (page breaks, TeX code, merged table cells, document settings). To keep everything, use <strong>Save as LyX Document</strong>.</p>
+<h2 id="mathml">Formulas in MathML</h2>
+<p>Formulas written in MathML (in EPUB books, OpenDocument files and Markdown files) become LaTeX formulas you can edit. A formula that carries its TeX is read from that; otherwise it’s read from the MathML itself:</p>
+<ul><li>Formulas from computer algebra systems (content MathML) are written in the usual notation: fractions, powers, functions, derivatives, integrals, sums, limits, sets and logic.</li><li>Numbered equations keep their numbers.</li><li>School arithmetic written out (additions, subtractions, multiplications and long divisions, with carries and lines) becomes a table of digits.</li><li>Colours, sizes and spaces are kept.</li></ul>
+<h2 id="latex">LaTeX files</h2>
+<p>A <code>.tex</code> file opens in a source editor with the same Editor, Editor and Preview, and Preview views as a document. Files it uses (<code>\input</code> files, images, bibliographies) are found next to it for the preview.</p>
+<ul><li><strong>Open as Document</strong> (for a whole document with <code>\documentclass</code>) reads it as a structured document: headings, lists, theorems, formulas, figures, tables and citations. What can’t be read as structure stays as TeX code, so it typesets as before. <strong>Show Source</strong> goes back to the LaTeX.</li><li><strong>Export with Files…</strong> packs the <code>.tex</code> file and the files it uses into a <code>.zip</code>.</li></ul>
+<p>The <code>.tex</code> file itself isn’t changed; <strong>Save as LyX Document</strong> keeps the result.</p>
+<h2 id="pdf">PDF files</h2>
+<p>A PDF opens in a viewer, with search on iPhone and iPad. A locked PDF asks for its password.</p>
+<p><strong>Edit as Document</strong> turns its text, headings, lists and tables into a document you can edit, worked out from the page layout. Displayed formulas and pictures come in as pictures, so compare the result with the original. Scanned pages are read with text recognition. PDFs whose author doesn’t allow copying text can’t be converted.</p>
+<p>A PDF exported by Linx Editor with the LyX document inside opens as that document (see <a href="preview-export.html#embed">The LyX document inside a PDF</a>).</p>
+<h2 id="lean">Lean files</h2>
+<p><code>.lean</code> files open as a document to read, with documentation as text and theorems as formulas. See <a href="lean.html">Lean files and their tools</a>.</p>
+<nav class="help-pager"><a href="preview-export.html">← The preview and export</a><a href="index.html">Linx Editor Help</a><a href="lyx.html">Working with LyX →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>
