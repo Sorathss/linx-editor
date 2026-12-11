@@ -61,7 +61,17 @@ aside.note { background: var(--card); border: 1px solid var(--rule); border-left
 .figure img { max-width: 100%; height: auto; border-radius: 8px; }
 nav.help-pager { margin: 2.5rem 0 0; width: 100%; justify-content: space-between; flex-wrap: wrap; }
 nav.help-pager a { color: var(--accent); }
+/* Language switcher and per-language type */
+nav .tag { font-size: 0.65rem; border: 1px solid var(--rule); border-radius: 4px; padding: 0 0.25rem; margin-left: 0.15rem; vertical-align: 0.1em; }
+nav.langs { margin: 0 0 1rem; width: 100%; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.9rem; }
+nav.langs a { color: var(--muted); }
+nav.langs [aria-current] { color: var(--text); font-weight: 600; }
+body { overflow-wrap: break-word; }
+html:lang(zh-Hans) body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+html:lang(ja) body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", sans-serif; }
+html:lang(ko) body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif; word-break: keep-all; }
+html:lang(zh-Hans) body, html:lang(ja) body { line-height: 1.7; }
 @media (max-width: 30rem) {
   header.site { flex-wrap: wrap; }
-  nav { margin-left: 0; width: 100%; }
+  nav { margin-left: 0; width: 100%; flex-wrap: wrap; }
 }

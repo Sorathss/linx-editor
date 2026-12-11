@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linx Editor Support</title>
 <meta name="description" content="Help and contact for Linx Editor.">
+<link rel="canonical" href="https://sorathss.github.io/linx-editor/support.html">
+<link rel="alternate" hreflang="en" href="https://sorathss.github.io/linx-editor/support.html">
+<link rel="alternate" hreflang="es" href="https://sorathss.github.io/linx-editor/es/support.html">
+<link rel="alternate" hreflang="fr" href="https://sorathss.github.io/linx-editor/fr/support.html">
+<link rel="alternate" hreflang="de" href="https://sorathss.github.io/linx-editor/de/support.html">
+<link rel="alternate" hreflang="it" href="https://sorathss.github.io/linx-editor/it/support.html">
+<link rel="alternate" hreflang="pt-BR" href="https://sorathss.github.io/linx-editor/pt/support.html">
+<link rel="alternate" hreflang="pl" href="https://sorathss.github.io/linx-editor/pl/support.html">
+<link rel="alternate" hreflang="ru" href="https://sorathss.github.io/linx-editor/ru/support.html">
+<link rel="alternate" hreflang="uk" href="https://sorathss.github.io/linx-editor/uk/support.html">
+<link rel="alternate" hreflang="tr" href="https://sorathss.github.io/linx-editor/tr/support.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://sorathss.github.io/linx-editor/zh-Hans/support.html">
+<link rel="alternate" hreflang="ja" href="https://sorathss.github.io/linx-editor/ja/support.html">
+<link rel="alternate" hreflang="ko" href="https://sorathss.github.io/linx-editor/ko/support.html">
+<link rel="alternate" hreflang="x-default" href="https://sorathss.github.io/linx-editor/support.html">
 <link rel="icon" href="linx-logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -36,7 +51,7 @@
 <h2>Common questions</h2>
 
 <h3>Does Linx Editor need an internet connection?</h3>
-<p>No. Linx Editor typesets on your device and includes the TeX files most documents need. It connects only when you ask it to: to open a repository, look up a reference, download an arXiv paper, the day's arXiv announcements or a missing TeX package, or hand a question to another AI assistant.</p>
+<p>No. Linx Editor typesets on your device and includes the TeX files most documents need. It connects only when you ask it to: to open a repository or see its checks, look up a reference, download an arXiv paper or the day's arXiv announcements, download a missing TeX package, or hand a question to another AI assistant. See the <a href="privacy.html">Privacy Policy</a> for every connection.</p>
 
 <h3>The preview says a package is missing</h3>
 <p>A few TeX packages can't be included because of their licence, for example pgfplots and mathrsfs. Turn on Settings → “Download missing TeX packages” and Linx Editor downloads what the document needs; the first time needs an internet connection.</p>
@@ -59,8 +74,17 @@
 <h3>How do I open a document from GitHub?</h3>
 <p>On iPhone and iPad, tap More… → Open Online Repository on the start screen; on a Mac, choose File → Open Online Repository…. Paste the link to a public repository on GitHub, GitLab, Codeberg or another Gitea or Forgejo server, Bitbucket or Azure DevOps. To read a whole project, such as a Lean library, use Open Project → Download a Repository. See <a href="help/repositories.html">Online repositories</a>.</p>
 
+<h3>How do I read a paper from arXiv, or the day's new papers?</h3>
+<p>Open the project picker (Open… → Open Project on the start screen of iPhone and iPad; File → Open Project… on a Mac). Under Paper from arXiv, type a paper's ID and tap Download Source, or open arXiv News, choose a field and tap a paper to open its PDF or its LaTeX source as a document. See <a href="help/arxiv.html">Papers from arXiv</a>.</p>
+
+<h3>What does “Checks on GitHub” show for a Lean file?</h3>
+<p>For a Lean file from a repository copy, the Lean menu (the shield) shows the result of the repository's own checks, usually a Lake build in which Lean checks every proof, for the commit the file was downloaded at: passed, failed, still running or none. The site does the checking; Linx Editor doesn't run Lean itself, and it needs an internet connection but no sign-in. See <a href="help/lean.html">Lean files and their tools</a>.</p>
+
 <h3>How do I copy a formula into Word or Pages?</h3>
 <p>Open the formula and tap Copy MathML, then paste it into Word, Pages, Keynote or a web editor as an equation. To bring a formula in, copy it as MathML (from Wikipedia, a MathJax page or Word) and choose Insert → Paste as Formula. See <a href="help/formulas.html">Formulas</a>.</p>
+
+<h3>A notice at the top of my document is in the way</h3>
+<p>Every notice can be closed with its close button. Closing it doesn't remove what it offered: Show Source for a document read from LaTeX stays in the ⋯ menu, and Edit as Document for a PDF is in the toolbar.</p>
 
 <h3>Where is Settings?</h3>
 <p>On iPad, the gear button in a document's toolbar; on iPhone, the More button → Export menu → Settings; on a Mac, Linx Editor → Settings.</p>
@@ -72,6 +96,7 @@
 <p>Linx Editor follows your device's language. To choose another one, open Settings → Language in Linx Editor; it applies the next time the app starts.</p>
 
 <footer>
+  <nav class="langs" aria-label="Language"><span lang="en" aria-current="true">English</span><a href="es/support.html" lang="es" hreflang="es">Español</a><a href="fr/support.html" lang="fr" hreflang="fr">Français</a><a href="de/support.html" lang="de" hreflang="de">Deutsch</a><a href="it/support.html" lang="it" hreflang="it">Italiano</a><a href="pt/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="pl/support.html" lang="pl" hreflang="pl">Polski</a><a href="ru/support.html" lang="ru" hreflang="ru">Русский</a><a href="uk/support.html" lang="uk" hreflang="uk">Українська</a><a href="tr/support.html" lang="tr" hreflang="tr">Türkçe</a><a href="zh-Hans/support.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="ko/support.html" lang="ko" hreflang="ko">한국어</a></nav>
   <p><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a></p>
 </footer>
 </main>

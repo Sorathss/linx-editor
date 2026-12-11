@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linx Editor Privacy Policy</title>
 <meta name="description" content="Linx Editor doesn't collect any data about you or your documents.">
+<link rel="canonical" href="https://sorathss.github.io/linx-editor/privacy.html">
+<link rel="alternate" hreflang="en" href="https://sorathss.github.io/linx-editor/privacy.html">
+<link rel="alternate" hreflang="es" href="https://sorathss.github.io/linx-editor/es/privacy.html">
+<link rel="alternate" hreflang="fr" href="https://sorathss.github.io/linx-editor/fr/privacy.html">
+<link rel="alternate" hreflang="de" href="https://sorathss.github.io/linx-editor/de/privacy.html">
+<link rel="alternate" hreflang="it" href="https://sorathss.github.io/linx-editor/it/privacy.html">
+<link rel="alternate" hreflang="pt-BR" href="https://sorathss.github.io/linx-editor/pt/privacy.html">
+<link rel="alternate" hreflang="pl" href="https://sorathss.github.io/linx-editor/pl/privacy.html">
+<link rel="alternate" hreflang="ru" href="https://sorathss.github.io/linx-editor/ru/privacy.html">
+<link rel="alternate" hreflang="uk" href="https://sorathss.github.io/linx-editor/uk/privacy.html">
+<link rel="alternate" hreflang="tr" href="https://sorathss.github.io/linx-editor/tr/privacy.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://sorathss.github.io/linx-editor/zh-Hans/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://sorathss.github.io/linx-editor/ja/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://sorathss.github.io/linx-editor/ko/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://sorathss.github.io/linx-editor/privacy.html">
 <link rel="icon" href="linx-logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -32,13 +47,21 @@
 
 <h2>Optional TeX package downloads</h2>
 <p>Linx Editor includes the TeX files most documents need, so it works without an internet connection and downloads nothing by default.</p>
-<p>If you turn on Settings → “Download missing TeX packages”, Linx Editor downloads TeX files that a document needs but the app doesn't include. They come from the public TeX package server of the open-source Tectonic project (relay.fullyjustified.net), over an encrypted HTTPS connection. Each request contains the name of a TeX file. As with any website, the server can see your device's IP address. Your documents and their contents are never sent. The developer of Linx Editor doesn't operate this server and receives nothing from it. You can turn the setting off at any time.</p>
+<p>If you turn on Settings → “Download missing TeX packages”, Linx Editor downloads TeX files that a document needs but the app doesn't include. They come from the public TeX package server of the open-source Tectonic project (relay.fullyjustified.net, which passes the request on to the project's file servers, also on fullyjustified.net), over an encrypted HTTPS connection. Each request contains the name of a TeX file. As with any website, the server can see your device's IP address. Your documents and their contents are never sent. The developer of Linx Editor doesn't operate this server and receives nothing from it. You can turn the setting off at any time.</p>
 
 <h2>Online repositories</h2>
-<p>When you open a public repository (Open Repository, or a project's dependencies), Linx Editor downloads its files, or the whole repository as one archive, from the site it is on: GitHub (github.com, api.github.com, codeload.github.com, raw.githubusercontent.com, media.githubusercontent.com), GitLab (gitlab.com), Codeberg (codeberg.org) or another Gitea or Forgejo server whose address you enter, Bitbucket (bitbucket.org, api.bitbucket.org) or Azure DevOps (dev.azure.com). Lean projects can download the modules they depend on from raw.githubusercontent.com. There is no sign-in and nothing is uploaded. As with any website, the site sees your device's IP address and what is downloaded, under its own privacy policy.</p>
+<p>When you open a public repository (Open Repository, Open Project → Download a Repository, or a project's dependencies), Linx Editor downloads its files, or the whole repository as one archive, from the site it is on. To list a repository's folders and branches, to search its branches and, for a Lean file from a repository, to show the result of the repository's own checks of the commit (“Checks on GitHub”, or on the file's site), it asks the same site for that information. The sites are:</p>
+<ul>
+  <li>GitHub: github.com, api.github.com, codeload.github.com, raw.githubusercontent.com and media.githubusercontent.com;</li>
+  <li>GitLab: gitlab.com, or a self-hosted GitLab server whose address you enter;</li>
+  <li>Codeberg (codeberg.org) or another Gitea or Forgejo server whose address you enter;</li>
+  <li>Bitbucket: bitbucket.org and api.bitbucket.org;</li>
+  <li>Azure DevOps: dev.azure.com, or an address ending in visualstudio.com.</li>
+</ul>
+<p>For an address it doesn't recognise, Linx Editor first asks that server which software it runs (a request to its <code>/api/v1/version</code> and <code>/api/v4/projects</code> addresses). Lean projects can download the modules they depend on from raw.githubusercontent.com. There is no sign-in and nothing is uploaded. As with any website, the site sees your device's IP address and what is requested, under its own privacy policy.</p>
 
 <h2>Bibliography look-ups and papers from arXiv</h2>
-<p>“Look Up and Add” sends the DOI you enter to doi.org (answered by Crossref or DataCite) or the arXiv identifier to export.arxiv.org, and adds the reference it gets back. “Import from a Link…” downloads the BibTeX file or Zotero group library (api.zotero.org) at the address you give. “Paper from arXiv” downloads the paper's source files from arxiv.org. “arXiv News” downloads the day's list of new papers in the field you choose from rss.arxiv.org, and a paper's PDF or source files from arxiv.org when you open one. Only the identifier, field or address you enter or choose is sent; your documents are not.</p>
+<p>“Look Up and Add” sends the DOI you enter to doi.org (answered by Crossref or DataCite) or the arXiv identifier to export.arxiv.org, and adds the reference it gets back. “Import from a Link…” downloads the BibTeX file or Zotero group library (api.zotero.org) at the address you give. “Paper from arXiv” downloads the paper's source files from arxiv.org. “arXiv News” downloads the day's list of new papers in the field you choose from rss.arxiv.org, and a paper's PDF or source files from arxiv.org when you open one. Linx Editor waits a few seconds between its requests to arXiv, as arXiv asks. Only the identifier, field or address you enter or choose is sent; your documents are not. As with any website, these servers see your device's IP address.</p>
 
 <h2>Apple Intelligence: Explain and Ask AI</h2>
 <p>Explain, Ask AI and the formula assistant use Apple Intelligence, which runs on your device: the text you pick and your questions are not sent anywhere. Questions you ask by voice are recognised on the device and aren't recorded or sent. Text in pictures is read on the device. These features need a device with Apple Intelligence and aren't offered on the China mainland storefront.</p>
@@ -63,6 +86,7 @@
 <p>Questions about this policy: open an issue at <a href="https://github.com/Sorathss/linx-editor/issues">github.com/Sorathss/linx-editor/issues</a>, or see <a href="support.html">Support</a>.</p>
 
 <footer>
+  <nav class="langs" aria-label="Language"><span lang="en" aria-current="true">English</span><a href="es/privacy.html" lang="es" hreflang="es">Español</a><a href="fr/privacy.html" lang="fr" hreflang="fr">Français</a><a href="de/privacy.html" lang="de" hreflang="de">Deutsch</a><a href="it/privacy.html" lang="it" hreflang="it">Italiano</a><a href="pt/privacy.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="pl/privacy.html" lang="pl" hreflang="pl">Polski</a><a href="ru/privacy.html" lang="ru" hreflang="ru">Русский</a><a href="uk/privacy.html" lang="uk" hreflang="uk">Українська</a><a href="tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a><a href="zh-Hans/privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="ja/privacy.html" lang="ja" hreflang="ja">日本語</a><a href="ko/privacy.html" lang="ko" hreflang="ko">한국어</a></nav>
   <p><a href="./">Home</a> · <a href="support.html">Support</a></p>
 </footer>
 </main>
