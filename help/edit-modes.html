@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit modes – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Edit modes</h1>
+<p>A file can be shown in up to four ways. Which of them a file offers depends on its kind.</p>
+<ul><li><strong>LyX Mode</strong>: the editor described in <a href="editor.html">The editor at a glance</a>, with headings, formulas, figures and tables, typeset by LaTeX.</li><li><strong>Plain Text</strong>: the file’s own text, with its markup in colour and a preview beside it. It is saved exactly as you type it.</li><li><strong>View Only</strong>: the document to read, without changing it. A PDF opens in the viewer, a Lean file in the reader.</li><li><strong>Page Layout</strong>: a Word or OpenDocument text on its pages, with edits saved in the file itself. See <a href="wysiwyg.html">Word documents on their pages</a>.</li></ul>
+<h2 id="switch">Switch the mode</h2>
+<p>Every open document can switch to its other modes with the mode button in the document’s toolbar. On the Mac and on iPad with a keyboard, the <strong>View</strong> menu has the same choices: <strong>LyX Mode</strong> (⌃⌘1), <strong>Plain Text</strong> (⌃⌘2), <strong>View Only</strong> (⌃⌘3) and <strong>Page Layout</strong> (⌃⌘4).</p>
+<p>Before switching to LyX Mode or plain text, Linx Editor says what the switch does, and you confirm or cancel:</p>
+<ul><li><strong>To LyX Mode</strong>, a LyX file is edited as it is, and changes are saved to it. A Markdown or MathML file is converted into a document; changes are saved to the file, written again in LyX Mode’s own style, so its text may change (what can’t be kept as written, such as raw HTML in Markdown, is listed). Any other file (LaTeX, plain text, Lean, Jupyter, Typst, Word, OpenDocument, RTF, PowerPoint, EPUB or PDF) is converted into a LyX document, so something may be lost or changed. The original file isn’t changed: to keep your edits, save a LyX copy with <strong>Save as LyX Document</strong>.</li><li><strong>To plain text</strong>, you edit the file’s own text, saved exactly as you type. Changes made in LyX Mode come along in LyX, Markdown and MathML files. Changes that can’t be saved to the file (in a LaTeX, plain text, Lean, Jupyter or Typst file) are lost, so Linx Editor asks first and you can save a LyX copy.</li><li><strong>To View Only</strong>, nothing in the file changes, so the switch happens at once. A converted PDF shows the PDF again; if you edited the conversion, Linx Editor asks first, because those edits are lost.</li><li><strong>To Page Layout</strong>, a Word or OpenDocument file is edited as it is. From a PDF, EPUB, PowerPoint, RTF, LaTeX, plain text, Jupyter, Typst or Lean file, Linx Editor makes a Word document and shows it on its pages, so something may look different. The original file isn’t changed: to keep your edits, use <strong>Save as Word Document</strong>.</li></ul>
+<p>The file opens in the mode you chose the next time too; a PDF always opens in the viewer. Choosing the mode set in Settings again forgets the choice.</p>
+<p>A LaTeX file that isn’t a whole document (it has no <code>\documentclass</code>), such as a chapter of a larger one, can only be edited as plain text.</p>
+<h2 id="plain">Plain text</h2>
+<ul><li><strong>Colours</strong> show the markup: in Markdown headings, emphasis, links, code and <code>$…$</code> formulas; in LaTeX commands, environments, comments and formulas; in LyX files the structure and insets; tags in MathML; keywords in Lean.</li><li><strong>Format</strong> (Markdown and LaTeX files) puts a heading, bold, italic, a link, a list, a quote, code, a formula or a table around the selection. With a keyboard: ⌘B, ⌘I and ⌘K.</li><li><strong>Undo</strong>, <strong>Find</strong> and replace, <strong>Word Count</strong>, <strong>Export PDF…</strong> and <strong>Browse Project</strong> work as in a document.</li><li>The <strong>preview</strong> (Editor and Preview, or Preview, in the toolbar) typesets the text as you type.</li><li>Line endings, the text encoding and a byte order mark stay as they were. A file you don’t change is saved byte for byte as it was.</li></ul>
+<h2 id="view-only">View only</h2>
+<p><strong>View Only</strong> shows the document without its editing tools, so nothing changes by accident. A PDF opens in the viewer and a Lean file in the reader, with its folded proofs and the Lean menu; other documents look as in LyX Mode. The preview, search and export still work. A file that can’t be written, such as a read-only one, always opens in View Only with a note; to edit it, save a copy with <strong>Save As…</strong>.</p>
+<h2 id="settings">Which mode a file opens in</h2>
+<p><strong>Settings ▸ Opening Files</strong> chooses the mode each kind of file opens in. It offers only the modes that kind can use:</p>
+<table><thead><tr><th>File</th><th>Opens in</th><th>Can also use</th></tr></thead><tbody><tr><td>LyX</td><td>LyX Mode</td><td>Plain Text, View Only</td></tr><tr><td>LaTeX</td><td>LyX Mode</td><td>Plain Text, Page Layout, View Only</td></tr><tr><td>Markdown</td><td>Plain Text</td><td>LyX Mode, View Only</td></tr><tr><td>Plain text</td><td>Plain Text</td><td>LyX Mode, Page Layout, View Only</td></tr><tr><td>MathML</td><td>LyX Mode</td><td>Plain Text, View Only</td></tr><tr><td>Jupyter</td><td>LyX Mode</td><td>Plain Text, Page Layout, View Only</td></tr><tr><td>Typst</td><td>Plain Text</td><td>LyX Mode, Page Layout, View Only</td></tr><tr><td>Word</td><td>Page Layout</td><td>LyX Mode, View Only</td></tr><tr><td>OpenDocument</td><td>LyX Mode</td><td>Page Layout, View Only</td></tr><tr><td>RTF, PowerPoint</td><td>LyX Mode</td><td>Page Layout, View Only</td></tr><tr><td>EPUB</td><td>View Only</td><td>LyX Mode, Page Layout</td></tr><tr><td>PDF</td><td>View Only</td><td>LyX Mode, Page Layout, by switching</td></tr><tr><td>Lean</td><td>View Only</td><td>LyX Mode, Plain Text, Page Layout</td></tr><tr><td>Pages, Keynote, Numbers</td><td>View Only (Quick Look)</td><td>—</td></tr></tbody></table>
+<p>Word, OpenDocument, RTF, PowerPoint, PDF and EPUB files aren’t text, so they have no plain mode. A PDF always opens in the viewer; <strong>Open as LyX Document</strong> and <strong>Open as Word Document</strong> convert it into a document you can edit (see <a href="other-formats.html#pdf">PDF files</a>). <strong>Restore Defaults</strong> goes back to the table above.</p>
+<nav class="help-pager"><a href="editor.html">← The editor at a glance</a><a href="index.html">Linx Editor Help</a><a href="wysiwyg.html">Word documents on their pages: Page Layout →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

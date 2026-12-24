@@ -19,6 +19,15 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://sorathss.github.io/linx-editor/zh-Hans/support.html">
 <link rel="alternate" hreflang="ja" href="https://sorathss.github.io/linx-editor/ja/support.html">
 <link rel="alternate" hreflang="ko" href="https://sorathss.github.io/linx-editor/ko/support.html">
+<link rel="alternate" hreflang="nl" href="https://sorathss.github.io/linx-editor/nl/support.html">
+<link rel="alternate" hreflang="sv" href="https://sorathss.github.io/linx-editor/sv/support.html">
+<link rel="alternate" hreflang="cs" href="https://sorathss.github.io/linx-editor/cs/support.html">
+<link rel="alternate" hreflang="hu" href="https://sorathss.github.io/linx-editor/hu/support.html">
+<link rel="alternate" hreflang="ro" href="https://sorathss.github.io/linx-editor/ro/support.html">
+<link rel="alternate" hreflang="el" href="https://sorathss.github.io/linx-editor/el/support.html">
+<link rel="alternate" hreflang="he" href="https://sorathss.github.io/linx-editor/he/support.html">
+<link rel="alternate" hreflang="ar" href="https://sorathss.github.io/linx-editor/ar/support.html">
+<link rel="alternate" hreflang="hi" href="https://sorathss.github.io/linx-editor/hi/support.html">
 <link rel="alternate" hreflang="x-default" href="https://sorathss.github.io/linx-editor/support.html">
 <link rel="icon" href="linx-logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -35,7 +44,7 @@
 <p class="lead">Questions, problems or suggestions are welcome.</p>
 
 <h2 id="help">Help</h2>
-<p>The <a href="help/">Linx Editor Help</a> explains how to write, typeset, export and read documents. The same help is in the app, and works without an internet connection: Settings → Linx Editor Help, Help → Linx Editor Help (⌘?) on a Mac, and More… → Linx Editor Help on the start screen of iPhone and iPad.</p>
+<p>The <a href="help/">Linx Editor Help</a> explains how to write, typeset, export and read documents. The same help is in the app, and works without an internet connection: Settings → Linx Editor Help, Help → Linx Editor Help (⌘?) on a Mac, and Open… → Linx Editor Help on the start screen of iPhone and iPad.</p>
 
 <h2>Contact</h2>
 <p>Open an issue at <a href="https://github.com/Sorathss/linx-editor/issues">github.com/Sorathss/linx-editor/issues</a> (a free GitHub account is needed). If a document doesn't open or typeset as expected, describe what happens and, if you can, attach a small document that shows it. Please remove anything private from it first.</p>
@@ -60,10 +69,10 @@
 <p>Opening a document gives Linx Editor access to that file only. When the preview asks for access to the document's folder, allow it once and Linx Editor remembers it. EPS and PostScript images can't be typeset on the device; convert them to PDF or PNG.</p>
 
 <h3>Which files can I open?</h3>
-<p>LyX documents (.lyx) from LyX 1.2 to 2.6, LaTeX (.tex, as a document or as source), Word (.docx), OpenDocument (.odt), EPUB books, PDFs (viewed, or turned into a document with Edit as Document), Markdown (.md), Lean files and projects, MathML (.mml), plain text and RTF. LyX documents are saved for LyX 2.5 by default (Settings → Saving). Imported files are never changed; to keep your edits, save a LyX copy.</p>
+<p>LyX documents (.lyx) from LyX 1.2 to 2.6, LaTeX (.tex, as a document or as source), Word (.docx), PowerPoint (.pptx), OpenDocument (.odt), EPUB books, PDFs (viewed, or turned into a document with Open as LyX Document or Open as Word Document), Markdown (.md), Jupyter (.ipynb), Typst (.typ), Lean files and projects, MathML (.mml), plain text and RTF. LyX documents are saved for LyX 2.5 by default (Settings → Saving). Your edits are saved in the file itself for LyX, Markdown and MathML files, for Word and OpenDocument files in Page Layout, and for any text file you edit as Plain Text. In LyX Mode, Markdown and MathML files are written again, so their text may change. Other files, such as a PDF, an EPUB book or a Word file in LyX Mode, aren't changed; to keep your edits, save a copy as a LyX or Word document.</p>
 
 <h3>Which formats can I export?</h3>
-<p>PDF, Word (.docx, with editable equations), OpenDocument (.odt), EPUB, HTML, LaTeX (.tex, with images in a .zip), Markdown, MathML (.mml), plain text and RTF, from the Export menu.</p>
+<p>PDF, Word (.docx, with editable equations), OpenDocument (.odt), EPUB, HTML, LaTeX (.tex, with images in a .zip), Markdown, Jupyter (.ipynb), Typst (.typ), MathML (.mml), plain text and RTF, from the Export menu. A Beamer presentation can also be exported as PowerPoint (.pptx).</p>
 
 <h3>How do I draw a graph or a chart?</h3>
 <p>Use Insert → Graph for curves (y = f(x), parametric, polar, or a list of points) and Insert → Chart for bar, line and pie charts of a table you type or paste from a spreadsheet. Formulas can be written in LaTeX (<code>\frac{1}{x}</code>, <code>\sin^2 x</code>) or calculator style (<code>sin(x)^2</code>). If a calculation takes long, tap Cancel.</p>
@@ -72,7 +81,7 @@
 <p>Select text and choose Explain, or open Ask AI from a document's toolbar to ask about the whole document or project, typed or by voice. Answers come from Apple Intelligence on your device. It needs a device with Apple Intelligence turned on; without it, Explain can hand your question to another assistant you choose. See <a href="help/ai.html">Explain with AI and Ask AI</a>.</p>
 
 <h3>How do I open a document from GitHub?</h3>
-<p>On iPhone and iPad, tap More… → Open Online Repository on the start screen; on a Mac, choose File → Open Online Repository…. Paste the link to a public repository on GitHub, GitLab, Codeberg or another Gitea or Forgejo server, Bitbucket or Azure DevOps. To read a whole project, such as a Lean library, use Open Project → Download a Repository. See <a href="help/repositories.html">Online repositories</a>.</p>
+<p>On iPhone and iPad, tap Open… → Open Online Repository on the start screen; on a Mac, choose File → Open Online Repository…. Paste the link to a public repository on GitHub, GitLab, Codeberg or another Gitea or Forgejo server, Bitbucket or Azure DevOps. To read a whole project, such as a Lean library, use Open Project → Download a Repository. See <a href="help/repositories.html">Online repositories</a>.</p>
 
 <h3>How do I read a paper from arXiv, or the day's new papers?</h3>
 <p>Open the project picker (Open… → Open Project on the start screen of iPhone and iPad; File → Open Project… on a Mac). Under Paper from arXiv, type a paper's ID and tap Download Source, or open arXiv News, choose a field and tap a paper to open its PDF or its LaTeX source as a document. See <a href="help/arxiv.html">Papers from arXiv</a>.</p>
@@ -84,7 +93,7 @@
 <p>Open the formula and tap Copy MathML, then paste it into Word, Pages, Keynote or a web editor as an equation. To bring a formula in, copy it as MathML (from Wikipedia, a MathJax page or Word) and choose Insert → Paste as Formula. See <a href="help/formulas.html">Formulas</a>.</p>
 
 <h3>A notice at the top of my document is in the way</h3>
-<p>Every notice can be closed with its close button. Closing it doesn't remove what it offered: Show Source for a document read from LaTeX stays in the ⋯ menu, and Edit as Document for a PDF is in the toolbar.</p>
+<p>Every notice can be closed with its close button. Closing it doesn't remove what it offered: Show Source for a document read from LaTeX stays in the ⋯ menu, and Open As for a PDF is in the toolbar.</p>
 
 <h3>Where is Settings?</h3>
 <p>On iPad, the gear button in a document's toolbar; on iPhone, the More button → Export menu → Settings; on a Mac, Linx Editor → Settings.</p>
@@ -96,7 +105,7 @@
 <p>Linx Editor follows your device's language. To choose another one, open Settings → Language in Linx Editor; it applies the next time the app starts.</p>
 
 <footer>
-  <nav class="langs" aria-label="Language"><span lang="en" aria-current="true">English</span><a href="es/support.html" lang="es" hreflang="es">Español</a><a href="fr/support.html" lang="fr" hreflang="fr">Français</a><a href="de/support.html" lang="de" hreflang="de">Deutsch</a><a href="it/support.html" lang="it" hreflang="it">Italiano</a><a href="pt/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="pl/support.html" lang="pl" hreflang="pl">Polski</a><a href="ru/support.html" lang="ru" hreflang="ru">Русский</a><a href="uk/support.html" lang="uk" hreflang="uk">Українська</a><a href="tr/support.html" lang="tr" hreflang="tr">Türkçe</a><a href="zh-Hans/support.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="ko/support.html" lang="ko" hreflang="ko">한국어</a></nav>
+  <nav class="langs" aria-label="Language"><span lang="en" aria-current="true">English</span><a href="es/support.html" lang="es" hreflang="es">Español</a><a href="fr/support.html" lang="fr" hreflang="fr">Français</a><a href="de/support.html" lang="de" hreflang="de">Deutsch</a><a href="it/support.html" lang="it" hreflang="it">Italiano</a><a href="pt/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="pl/support.html" lang="pl" hreflang="pl">Polski</a><a href="ru/support.html" lang="ru" hreflang="ru">Русский</a><a href="uk/support.html" lang="uk" hreflang="uk">Українська</a><a href="tr/support.html" lang="tr" hreflang="tr">Türkçe</a><a href="zh-Hans/support.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="ko/support.html" lang="ko" hreflang="ko">한국어</a><a href="nl/support.html" lang="nl" hreflang="nl">Nederlands</a><a href="sv/support.html" lang="sv" hreflang="sv">Svenska</a><a href="cs/support.html" lang="cs" hreflang="cs">Čeština</a><a href="hu/support.html" lang="hu" hreflang="hu">Magyar</a><a href="ro/support.html" lang="ro" hreflang="ro">Română</a><a href="el/support.html" lang="el" hreflang="el">Ελληνικά</a><a href="he/support.html" lang="he" hreflang="he">עברית</a><a href="ar/support.html" lang="ar" hreflang="ar">العربية</a><a href="hi/support.html" lang="hi" hreflang="hi">हिन्दी</a></nav>
   <p><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a></p>
 </footer>
 </main>

@@ -19,6 +19,15 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://sorathss.github.io/linx-editor/zh-Hans/privacy.html">
 <link rel="alternate" hreflang="ja" href="https://sorathss.github.io/linx-editor/ja/privacy.html">
 <link rel="alternate" hreflang="ko" href="https://sorathss.github.io/linx-editor/ko/privacy.html">
+<link rel="alternate" hreflang="nl" href="https://sorathss.github.io/linx-editor/nl/privacy.html">
+<link rel="alternate" hreflang="sv" href="https://sorathss.github.io/linx-editor/sv/privacy.html">
+<link rel="alternate" hreflang="cs" href="https://sorathss.github.io/linx-editor/cs/privacy.html">
+<link rel="alternate" hreflang="hu" href="https://sorathss.github.io/linx-editor/hu/privacy.html">
+<link rel="alternate" hreflang="ro" href="https://sorathss.github.io/linx-editor/ro/privacy.html">
+<link rel="alternate" hreflang="el" href="https://sorathss.github.io/linx-editor/el/privacy.html">
+<link rel="alternate" hreflang="he" href="https://sorathss.github.io/linx-editor/he/privacy.html">
+<link rel="alternate" hreflang="ar" href="https://sorathss.github.io/linx-editor/ar/privacy.html">
+<link rel="alternate" hreflang="hi" href="https://sorathss.github.io/linx-editor/hi/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://sorathss.github.io/linx-editor/privacy.html">
 <link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
@@ -32,41 +41,62 @@
 </header>
 
 <h1>Política de privacidad</h1>
-<p class="muted">En vigor desde el 11 de diciembre de 2026</p>
+<p class="muted">En vigor desde el 24 de diciembre de 2026</p>
 <aside class="note"><p>Esta es una traducción. Si difiere de la versión en inglés, prevalece la versión en inglés: <a href="../privacy.html" hreflang="en" lang="en">Privacy Policy (English)</a>.</p></aside>
 
 <p>Linx Editor es un editor de documentos para iPhone, iPad y Mac. Esta política explica qué ocurre con tu información cuando lo usas. En resumen: Linx Editor no recopila ningún dato sobre ti ni sobre tus documentos. Solo se conecta a internet cuando se lo pides, para las acciones que se describen a continuación, y nunca con el desarrollador.</p>
 
 <h2>Tus documentos</h2>
-<p>Tus documentos permanecen donde los guardas: en tu dispositivo o en el almacenamiento que elijas, como iCloud Drive u otro proveedor de la app Archivos. Linx Editor compone los documentos en tu dispositivo. No envía tus documentos ni su contenido al desarrollador ni a nadie más. Si guardas documentos en iCloud Drive u otro servicio en la nube, se les aplica la política de privacidad de ese servicio.</p>
+<p>Tus documentos permanecen donde los guardas: en tu dispositivo o en el almacenamiento que elijas, como iCloud Drive u otro proveedor de la app Archivos. Linx Editor compone los documentos en tu dispositivo. Nunca envía tus documentos ni su contenido al desarrollador. Solo envía algo de ellos a otros cuando tú lo decides: cuando haces commit de archivos en un repositorio o cuando preguntas a otro asistente. Ambos casos se describen más abajo. Si guardas documentos en iCloud Drive u otro servicio en la nube, se les aplica la política de privacidad de ese servicio.</p>
+<p>Cuando editas un archivo de Word u OpenDocument en Diseño de página, Linx Editor conserva una copia del original en el almacenamiento propio de la app en tu dispositivo, para que «Volver al original» pueda recuperarlo. Conserva hasta 100 originales y elimina los más antiguos para hacer sitio. La copia permanece aunque elimines el documento. Si haces una copia de seguridad de tu dispositivo, puede incluir estas copias.</p>
 
-<h2>Sin cuentas, analíticas, anuncios ni seguimiento</h2>
-<p>Linx Editor no tiene cuentas de usuario. No contiene código de analíticas, publicidad, informes de fallos ni seguimiento, y no comparte información con intermediarios de datos ni con anunciantes.</p>
+<h2>Sin registro, analíticas, anuncios ni seguimiento</h2>
+<p>Linx Editor no tiene cuentas de usuario propias: nunca te registras con el desarrollador. No contiene código de analíticas, publicidad, informes de fallos ni seguimiento, y no comparte información con intermediarios de datos ni con anunciantes.</p>
 
 <h2>Ajustes</h2>
-<p>Tus ajustes, como el idioma de la interfaz y la vista que usaste por última vez, y las carpetas a las que has dado acceso a Linx Editor (para las imágenes junto a un documento) se guardan solo en tu dispositivo.</p>
+<p>Tus ajustes, como el idioma de la interfaz y la vista que usaste por última vez, y las carpetas a las que has dado acceso a Linx Editor (para las imágenes junto a un documento) se guardan solo en tu dispositivo. Lo que el editor de fórmulas aprende de tu escritura (Ajustes → «Aprender de mi escritura»: los trazos de los símbolos que corriges y de las fórmulas que insertas, con su LaTeX) también se guarda solo en tu dispositivo, no se incluye en las copias de seguridad y se elimina con «Olvidar mi escritura».</p>
 
 <h2>Descarga opcional de paquetes TeX</h2>
 <p>Linx Editor incluye los archivos TeX que necesitan la mayoría de los documentos, así que funciona sin conexión a internet y no descarga nada por defecto.</p>
-<p>Si activas Ajustes → “Descargar paquetes TeX que faltan”, Linx Editor descarga los archivos TeX que un documento necesita pero la app no incluye. Proceden del servidor público de paquetes TeX del proyecto de código abierto Tectonic (relay.fullyjustified.net, que reenvía la petición a los servidores de archivos del proyecto, también en fullyjustified.net), mediante una conexión HTTPS cifrada. Cada petición contiene el nombre de un archivo TeX. Como en cualquier sitio web, el servidor puede ver la dirección IP de tu dispositivo. Tus documentos y su contenido nunca se envían. El desarrollador de Linx Editor no gestiona este servidor y no recibe nada de él. Puedes desactivar el ajuste en cualquier momento.</p>
+<p>Si activas Ajustes → “Descargar paquetes TeX que faltan”, Linx Editor descarga los archivos TeX que un documento necesita pero la app no incluye. Proceden de una copia de TeX Live 2026 que el desarrollador de Linx Editor publica como descarga en GitHub (github.com, que pasa la descarga a los servidores de archivos de GitHub en githubusercontent.com), mediante una conexión HTTPS cifrada. Cada petición pide una parte de ese archivo. Como en cualquier sitio web, GitHub puede ver la dirección IP de tu dispositivo. Tus documentos y su contenido nunca se envían. El desarrollador de Linx Editor no recibe nada sobre estas descargas, aparte del número de descargas que muestra GitHub. Puedes desactivar el ajuste en cualquier momento.</p>
+<p>Las versiones anteriores a la 1.0.2 obtienen estos archivos del servidor público del proyecto de código abierto Tectonic (relay.fullyjustified.net, que reenvía la petición a los servidores de archivos del proyecto, también en fullyjustified.net). Cada petición contiene el nombre de un archivo TeX.</p>
 
 <h2>Repositorios en línea</h2>
-<p>Cuando abres un repositorio público (Abrir repositorio, Abrir proyecto → Descargar un repositorio, o las dependencias de un proyecto), Linx Editor descarga sus archivos, o todo el repositorio como un único archivo comprimido, del sitio en el que está. Para listar las carpetas y ramas de un repositorio, buscar en sus ramas y, en el caso de un archivo Lean de un repositorio, mostrar el resultado de las comprobaciones del propio repositorio sobre la confirmación (“Comprobaciones en GitHub”, o en el sitio del archivo), pide esa información al mismo sitio. Los sitios son:</p>
+<p>Cuando abres un repositorio (Abrir repositorio, Abrir proyecto → Descargar un repositorio, o las dependencias de un proyecto), Linx Editor descarga sus archivos, o todo el repositorio como un único archivo comprimido, del sitio en el que está. Para listar las carpetas y ramas de un repositorio, buscar en sus ramas y, en el caso de un archivo Lean de un repositorio, mostrar el resultado de las comprobaciones del propio repositorio sobre la confirmación (“Comprobaciones en GitHub”, o en el sitio del archivo), pide esa información al mismo sitio. Los sitios son:</p>
 <ul>
   <li>GitHub: github.com, api.github.com, codeload.github.com, raw.githubusercontent.com y media.githubusercontent.com;</li>
   <li>GitLab: gitlab.com, o un servidor GitLab autoalojado cuya dirección introduces;</li>
   <li>Codeberg (codeberg.org) u otro servidor Gitea o Forgejo cuya dirección introduces;</li>
   <li>Bitbucket: bitbucket.org y api.bitbucket.org;</li>
-  <li>Azure DevOps: dev.azure.com, o una dirección que termine en visualstudio.com.</li>
+  <li>Azure DevOps: dev.azure.com, o una dirección que termine en visualstudio.com;</li>
+  <li>Sourcehut: git.sr.ht, o un servidor Sourcehut autoalojado cuya dirección introduces;</li>
+  <li>Gitiles: direcciones que terminan en googlesource.com, u otro servidor Gitiles cuya dirección introduces;</li>
+  <li>Gerrit: un servidor Gerrit cuya dirección introduces, como gerrit.wikimedia.org o review.opendev.org.</li>
 </ul>
-<p>Ante una dirección que no reconoce, Linx Editor pregunta primero a ese servidor qué software ejecuta (una petición a sus direcciones <code>/api/v1/version</code> y <code>/api/v4/projects</code>). Los proyectos Lean pueden descargar los módulos de los que dependen desde raw.githubusercontent.com. No hay inicio de sesión y no se sube nada. Como en cualquier sitio web, el sitio ve la dirección IP de tu dispositivo y lo que se solicita, conforme a su propia política de privacidad.</p>
+<p>Ante una dirección que no reconoce, Linx Editor pregunta primero a ese servidor qué software ejecuta (una petición a sus direcciones <code>/api/v1/version</code>, <code>/api/v4/projects</code> y <code>/config/server/version</code>). Los proyectos Lean pueden descargar los módulos de los que dependen desde raw.githubusercontent.com. Salvo que inicies sesión en el sitio (véase más abajo), no hay inicio de sesión y no se sube nada. Como en cualquier sitio web, el sitio ve la dirección IP de tu dispositivo y lo que se solicita, conforme a su propia política de privacidad.</p>
+
+<h2>Inicio de sesión en sitios de repositorios</h2>
+<p>Puedes iniciar sesión en GitHub, GitLab, Codeberg u otro servidor Gitea o Forgejo, Bitbucket o Azure DevOps en Ajustes → “Cuentas”, para abrir tus repositorios privados, hacer commit de tus cambios y abrir pull requests. En GitHub inicias sesión con un código que introduces en github.com, y en GitLab.com en la propia página de inicio de sesión de GitLab, así que Linx Editor nunca ve tu contraseña. En los demás sitios pegas un token que creaste en el sitio.</p>
+<p>El token que da el sitio se guarda solo en el llavero de tu dispositivo (no se sincroniza con otros dispositivos) y solo se envía a ese sitio, a las direcciones indicadas arriba, para lo que pides a Linx Editor. Linx Editor muestra el nombre de tu cuenta tal como lo indica el sitio. “Cerrar sesión” borra el token de tu dispositivo. No se envía nada sobre tu cuenta al desarrollador.</p>
+<p>Solo se suben archivos cuando haces commit: los archivos que eliges y tu mensaje van al sitio y al repositorio que elegiste, con tu cuenta, de inmediato. Abrir un pull request envía su título y su descripción a ese sitio. Guardar un documento nunca sube nada. El sitio conserva lo que envías conforme a sus propios términos y su política de privacidad.</p>
+
+<h2>Enlaces de Google Drive</h2>
+<p>Cuando pegas en Abrir repositorio en línea un enlace a un archivo de Google Drive o a un documento de Google Docs y tocas “Abrir archivo”, Linx Editor descarga ese único archivo de Google: de drive.google.com, docs.google.com o drive.usercontent.google.com, y de las direcciones de Google a las que estas pasan la petición. Un documento de Google Docs se descarga como archivo de Word. Con un archivo grande, Google responde primero con una página que dice que no puede analizarlo en busca de virus; Linx Editor pide entonces el archivo una vez más. Solo se pide el archivo que indica el enlace. No hay inicio de sesión en Google ni clave de API, no se sube nada y las cookies que Google pone durante la descarga se descartan al terminar. La copia y el enlace se quedan en tu dispositivo. “Ver en Google Drive” abre la página del archivo en tu navegador web. Si el archivo no está compartido con cualquier persona que tenga el enlace, Google puede responder con su página de inicio de sesión (accounts.google.com), y Linx Editor se detiene ahí. Como en cualquier sitio web, Google ve la dirección IP de tu dispositivo y lo que se solicita, conforme a su propia política de privacidad.</p>
 
 <h2>Búsquedas bibliográficas y artículos de arXiv</h2>
 <p>“Buscar y añadir” envía el DOI que introduces a doi.org (que responde Crossref o DataCite) o el identificador de arXiv a export.arxiv.org, y añade la referencia que recibe. “Importar desde un enlace…” descarga el archivo BibTeX o la biblioteca de grupo de Zotero (api.zotero.org) de la dirección que indicas. “Artículo de arXiv” descarga los archivos fuente del artículo de arxiv.org. “Novedades de arXiv” descarga de rss.arxiv.org la lista del día de artículos nuevos del campo que eliges, y el PDF o los archivos fuente de un artículo de arxiv.org cuando abres uno. Linx Editor espera unos segundos entre sus peticiones a arXiv, como pide arXiv. Solo se envía el identificador, el campo o la dirección que introduces o eliges; tus documentos no. Como en cualquier sitio web, estos servidores ven la dirección IP de tu dispositivo.</p>
 
 <h2>Apple Intelligence: Explicar y Preguntar a la IA</h2>
 <p>Explicar, Preguntar a la IA y el asistente de fórmulas usan Apple Intelligence, que se ejecuta en tu dispositivo: el texto que seleccionas y tus preguntas no se envían a ninguna parte. Las preguntas que haces por voz se reconocen en el dispositivo y no se graban ni se envían. El texto de las imágenes se lee en el dispositivo. Estas funciones requieren un dispositivo con Apple Intelligence y no se ofrecen en la tienda de China continental.</p>
-<p>Si decides enviar una pregunta a otro asistente (Claude, ChatGPT o Grok, o cualquier app mediante la hoja de compartir), Linx Editor muestra un aviso la primera vez y luego abre el sitio web de ese asistente (claude.ai, chatgpt.com o grok.com) o la hoja de compartir con la pregunta y el texto que seleccionaste. A partir de ahí se aplica la política de privacidad de ese asistente. Linx Editor no envía nada por su cuenta.</p>
+<p>Si decides preguntar a otro asistente (Claude, ChatGPT o Grok, o cualquier app mediante la hoja de compartir), Linx Editor muestra un aviso la primera vez y luego abre el sitio web de ese asistente (claude.ai, chatgpt.com o grok.com) o la hoja de compartir con tu pregunta y aquello a lo que se refiere, para que el asistente pueda entenderla:</p>
+<ul>
+  <li>el texto que seleccionaste o, en Preguntar a la IA, la parte del documento que estás viendo;</li>
+  <li>el párrafo y el título de la sección a los que pertenece, y el título y el resumen del documento;</li>
+  <li>los nombres de las imágenes de ese texto y el texto que Linx Editor haya leído en ellas; si usas la hoja de compartir en Explicar, las propias imágenes;</li>
+  <li>en el código Lean, los enunciados y la documentación de las declaraciones de las que trata;</li>
+  <li>en Preguntar a la IA, para un proyecto sin ningún documento abierto, el nombre del proyecto y una lista de sus archivos.</li>
+</ul>
+<p>A partir de ahí se aplica la política de privacidad de ese asistente. Linx Editor no envía nada por su cuenta.</p>
 
 <h2>Cámara, fotos y micrófono</h2>
 <p>La cámara se usa solo cuando haces una foto o escaneas una página para un documento. Las imágenes de tu fototeca llegan a través del selector del sistema, que da a Linx Editor solo las imágenes que eliges. En ambos casos, las imágenes se guardan junto al documento. El micrófono se usa solo mientras haces una pregunta por voz a Preguntar a la IA. Linx Editor pide acceso a la cámara y al micrófono la primera vez, y puedes cambiarlo en Ajustes.</p>
@@ -87,7 +117,7 @@
 <p>Preguntas sobre esta política: abre una incidencia (issue) en <a href="https://github.com/Sorathss/linx-editor/issues">github.com/Sorathss/linx-editor/issues</a>, o consulta <a href="support.html">Soporte</a>.</p>
 
 <footer>
-  <nav class="langs" aria-label="Idioma"><a href="../privacy.html" lang="en" hreflang="en">English</a><span lang="es" aria-current="true">Español</span><a href="../fr/privacy.html" lang="fr" hreflang="fr">Français</a><a href="../de/privacy.html" lang="de" hreflang="de">Deutsch</a><a href="../it/privacy.html" lang="it" hreflang="it">Italiano</a><a href="../pt/privacy.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pl/privacy.html" lang="pl" hreflang="pl">Polski</a><a href="../ru/privacy.html" lang="ru" hreflang="ru">Русский</a><a href="../uk/privacy.html" lang="uk" hreflang="uk">Українська</a><a href="../tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zh-Hans/privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../ja/privacy.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/privacy.html" lang="ko" hreflang="ko">한국어</a></nav>
+  <nav class="langs" aria-label="Idioma"><a href="../privacy.html" lang="en" hreflang="en">English</a><span lang="es" aria-current="true">Español</span><a href="../fr/privacy.html" lang="fr" hreflang="fr">Français</a><a href="../de/privacy.html" lang="de" hreflang="de">Deutsch</a><a href="../it/privacy.html" lang="it" hreflang="it">Italiano</a><a href="../pt/privacy.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pl/privacy.html" lang="pl" hreflang="pl">Polski</a><a href="../ru/privacy.html" lang="ru" hreflang="ru">Русский</a><a href="../uk/privacy.html" lang="uk" hreflang="uk">Українська</a><a href="../tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zh-Hans/privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../ja/privacy.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/privacy.html" lang="ko" hreflang="ko">한국어</a><a href="../nl/privacy.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/privacy.html" lang="sv" hreflang="sv">Svenska</a><a href="../cs/privacy.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/privacy.html" lang="hu" hreflang="hu">Magyar</a><a href="../ro/privacy.html" lang="ro" hreflang="ro">Română</a><a href="../el/privacy.html" lang="el" hreflang="el">Ελληνικά</a><a href="../he/privacy.html" lang="he" hreflang="he">עברית</a><a href="../ar/privacy.html" lang="ar" hreflang="ar">العربية</a><a href="../hi/privacy.html" lang="hi" hreflang="hi">हिन्दी</a></nav>
   <p><a href="./">Inicio</a> · <a href="support.html">Soporte</a></p>
 </footer>
 </main>

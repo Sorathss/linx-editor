@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounts, branches, commits and pull requests – Linx Editor Help</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+</head>
+<body class="help">
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="../">Linx Editor</a>
+  <nav><a href="../">Home</a><a href="index.html">Help</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+</header>
+<h1>Accounts, branches, commits and pull requests</h1>
+<p>Sign in to a site, and a repository you downloaded whole becomes a working copy: you can switch branches, see what you changed, commit and push your changes, and open pull requests. Linx Editor does this through each site’s own web interface for apps; it has no Git program of its own.</p>
+<h2 id="accounts">Sign in</h2>
+<p>Open <a href="settings.html">Settings</a>, then <strong>Accounts</strong> under <strong>Repositories</strong> (Mac: <strong>Accounts…</strong>). Under <strong>Add Account</strong>:</p>
+<ul><li><strong>GitHub…</strong>: tap <strong>Get a Code</strong>, then <strong>Copy Code and Open GitHub</strong>, paste the code on github.com and allow Linx Editor. The sign-in finishes by itself. Turn on <strong>Include private repositories</strong> first to read and change your private repositories too.</li><li><strong>GitLab.com…</strong>: <strong>Sign In with GitLab.com</strong> opens GitLab’s own sign-in page. Linx Editor never sees your password.</li><li><strong>Other Site with a Token…</strong>: for Codeberg and other Gitea or Forgejo servers, a self-hosted GitLab, Bitbucket and Azure DevOps. Choose the <strong>Site</strong>, tap <strong>Make a Token on the Site</strong>, make a token with the permissions listed under the field, paste it under <strong>Token</strong> and tap <strong>Sign In</strong>. For Bitbucket, enter your Atlassian account’s email with an API token; a repository access token works without the email. For Azure DevOps, enter the <strong>Organization</strong>.</li></ul>
+<p>Tokens are kept in the Keychain on your device and are sent only to their own site. <strong>Sign Out</strong> deletes the token from your device; a token you made yourself stays valid on the site until you delete it there.</p>
+<p>Signed in, private repositories open like public ones, in <strong>Open Online Repository</strong> and <strong>Download a Repository</strong>.</p>
+<h2 id="working-copy">A working copy</h2>
+<p>Download a repository whole in <a href="projects.html#download">the project reader</a>, then tap <strong>Branches and Changes</strong> in the reader’s toolbar. A file you opened from a repository has the same button in its banner (<strong>Branches and Changes…</strong>).</p>
+<p>If only some files of the repository are on your device (you opened them one by one), tap <strong>Download the Whole Repository</strong> first. Linx Editor fetches the rest at the same commit; files you changed are kept.</p>
+<p>The panel shows the branch and commit the copy is at, and three lists:</p>
+<ul><li><strong>Changes</strong>: the files you changed, added or deleted since that commit. Tap one to see what changed, line by line. Touch and hold (Mac: Control-click) for <strong>Discard Changes</strong>, which puts the file back as it is at the commit.</li><li><strong>History</strong>: the branch’s commits. Tap one for its message and files, <strong>Check Out This Commit…</strong> and <strong>Show on GitHub</strong> (or the commit’s site).</li><li><strong>Pull Requests</strong>: the repository’s open pull requests.</li></ul>
+<h2 id="branches">Branches and updates</h2>
+<p>The <strong>Branches</strong> menu has:</p>
+<ul><li><strong>Update from GitHub</strong> (or the copy’s site): fetches the commits made on the site since your copy. Only files that changed are downloaded.</li><li><strong>Switch to</strong>, then a branch: puts that branch’s files on your device.</li><li><strong>New Branch…</strong>: makes a branch on the site at your copy’s commit, and moves the copy to it. Your changes come along, still to commit.</li></ul>
+<p>Files you changed are never overwritten without asking. When a file changed both on your device and on the site, Linx Editor asks what to do with it:</p>
+<ul><li><strong>Keep Mine</strong> leaves your version; it stays a change to commit.</li><li><strong>Take</strong> the site’s version (<strong>Take GitHub’s</strong>, with the site’s name) replaces yours; your changes are lost.</li><li><strong>Keep Both</strong> keeps yours and saves the site’s version next to it, with the branch (or commit) in its name, for example “thesis (main).lyx”.</li></ul>
+<p>After <strong>Check Out This Commit…</strong> the copy is at that commit, not on a branch. To commit there, tap <strong>New Branch Here…</strong>.</p>
+<h2 id="commit">Commit and push</h2>
+<ol><li>In <strong>Changes</strong>, tap <strong>Commit…</strong>.</li><li>Choose the files, and write what changed and why under <strong>Message</strong>.</li><li>Tap <strong>Commit</strong>, then <strong>Commit and Push</strong>.</li></ol>
+<p>The commit is made on the site at once, on your copy’s branch, under your account. Only the files you chose are sent. Nothing is sent when you save a document; only a commit sends files.</p>
+<p>If someone else pushed to the branch since your copy, nothing is sent and Linx Editor says so: tap <strong>Update First</strong>, then commit again.</p>
+<h2 id="pull-requests">Pull requests</h2>
+<ul><li><strong>New Pull Request…</strong> asks to take the commits of your copy’s branch into another branch (<strong>Into</strong>). Give it a title and a description, and tap <strong>Open</strong>. GitLab calls these merge requests.</li><li><strong>Check Out</strong> a pull request (swipe it, or touch and hold) to put its files on your device and read them.</li><li><strong>Open in Browser</strong> shows it on the site, to review, comment or merge.</li></ul>
+<h2 id="forks">Repositories you can’t write to</h2>
+<p>When your account can’t write to a repository, Linx Editor makes a fork of it under your account (on GitHub, GitLab, Codeberg and other Gitea or Forgejo servers, and Bitbucket). <strong>New Branch…</strong> or <strong>Commit…</strong> asks for a branch name: the branch and your commits go to your fork, and <strong>New Pull Request…</strong> offers them to the original repository. Azure DevOps has no forks this way; ask for access to the repository instead.</p>
+<h2 id="limits">What it doesn’t do</h2>
+<ul><li>There is no merging inside a file: a file changed on both sides is settled with <strong>Keep Mine</strong>, the site’s version or <strong>Keep Both</strong>.</li><li>Pull requests are reviewed and merged on the site (<strong>Open in Browser</strong>).</li><li>Sourcehut, Gitiles and Gerrit can be read and updated, but Linx Editor can’t sign in to them.</li><li>A repository cloned with a Git app (opened with <strong>Choose Folder…</strong>) is read as it is; use that app to commit.</li></ul>
+<nav class="help-pager"><a href="repositories.html">← Online repositories</a><a href="index.html">Linx Editor Help</a><a href="projects.html">The project reader →</a></nav>
+<footer>
+  <p><a href="../">Home</a> · <a href="index.html">Linx Editor Help</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</main>
+</body>
+</html>

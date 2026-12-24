@@ -19,6 +19,15 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://sorathss.github.io/linx-editor/zh-Hans/support.html">
 <link rel="alternate" hreflang="ja" href="https://sorathss.github.io/linx-editor/ja/support.html">
 <link rel="alternate" hreflang="ko" href="https://sorathss.github.io/linx-editor/ko/support.html">
+<link rel="alternate" hreflang="nl" href="https://sorathss.github.io/linx-editor/nl/support.html">
+<link rel="alternate" hreflang="sv" href="https://sorathss.github.io/linx-editor/sv/support.html">
+<link rel="alternate" hreflang="cs" href="https://sorathss.github.io/linx-editor/cs/support.html">
+<link rel="alternate" hreflang="hu" href="https://sorathss.github.io/linx-editor/hu/support.html">
+<link rel="alternate" hreflang="ro" href="https://sorathss.github.io/linx-editor/ro/support.html">
+<link rel="alternate" hreflang="el" href="https://sorathss.github.io/linx-editor/el/support.html">
+<link rel="alternate" hreflang="he" href="https://sorathss.github.io/linx-editor/he/support.html">
+<link rel="alternate" hreflang="ar" href="https://sorathss.github.io/linx-editor/ar/support.html">
+<link rel="alternate" hreflang="hi" href="https://sorathss.github.io/linx-editor/hi/support.html">
 <link rel="alternate" hreflang="x-default" href="https://sorathss.github.io/linx-editor/support.html">
 <link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
@@ -35,7 +44,7 @@
 <p class="lead">Вопросы, проблемы и пожелания приветствуются.</p>
 
 <h2 id="help">Справка</h2>
-<p><a href="../help/">Справка Linx Editor</a> объясняет, как писать, верстать, экспортировать и читать документы. Та же справка есть в приложении и работает без интернета: Настройки → Справка Linx Editor, Справка → Справка Linx Editor (⌘?) на Mac и Ещё… → Справка Linx Editor на стартовом экране iPhone и iPad.</p>
+<p><a href="../help/">Справка Linx Editor</a> объясняет, как писать, верстать, экспортировать и читать документы. Та же справка есть в приложении и работает без интернета: Настройки → Справка Linx Editor, Справка → Справка Linx Editor (⌘?) на Mac и Открыть… → Справка Linx Editor на стартовом экране iPhone и iPad.</p>
 <p class="muted">Онлайн-справка доступна на английском. Справка, встроенная в приложение, — на вашем языке.</p>
 
 <h2>Связаться с нами</h2>
@@ -61,10 +70,10 @@
 <p>Когда вы открываете документ, Linx Editor получает доступ только к этому файлу. Когда просмотр запросит доступ к папке документа, разрешите его один раз, и Linx Editor запомнит. Изображения EPS и PostScript на устройстве верстать нельзя; преобразуйте их в PDF или PNG.</p>
 
 <h3>Какие файлы можно открыть?</h3>
-<p>Документы LyX (.lyx) от LyX 1.2 до 2.6, LaTeX (.tex, как документ или как исходный код), Word (.docx), OpenDocument (.odt), книги EPUB, PDF (для просмотра или для преобразования в документ командой «Редактировать как документ»), Markdown (.md), файлы и проекты Lean, MathML (.mml), обычный текст и RTF. Документы LyX по умолчанию сохраняются для LyX 2.5 (Настройки → Сохранение). Импортированные файлы никогда не изменяются; чтобы сохранить правки, сохраните копию в формате LyX.</p>
+<p>Документы LyX (.lyx) от LyX 1.2 до 2.6, LaTeX (.tex, как документ или как исходный код), Word (.docx), PowerPoint (.pptx), OpenDocument (.odt), книги EPUB, PDF (для просмотра или для преобразования в документ командой «Открыть как документ LyX» или «Открыть как документ Word»), Markdown (.md), Jupyter (.ipynb), Typst (.typ), файлы и проекты Lean, MathML (.mml), обычный текст и RTF. Документы LyX по умолчанию сохраняются для LyX 2.5 (Настройки → Сохранение). Правки сохраняются в самом файле для файлов LyX, Markdown и MathML, для файлов Word и OpenDocument в режиме «Разметка страницы» и для любого текстового файла, который вы редактируете в режиме «Простой текст». В режиме LyX файлы Markdown и MathML записываются заново, поэтому их текст может измениться. Остальные файлы, например PDF, книга EPUB или файл Word в режиме LyX, не изменяются; чтобы сохранить правки, сохраните копию как документ LyX или Word.</p>
 
 <h3>В какие форматы можно экспортировать?</h3>
-<p>В PDF, Word (.docx, с редактируемыми уравнениями), OpenDocument (.odt), EPUB, HTML, LaTeX (.tex, с изображениями в архиве .zip), Markdown, MathML (.mml), обычный текст и RTF — из меню «Экспорт».</p>
+<p>В PDF, Word (.docx, с редактируемыми уравнениями), OpenDocument (.odt), EPUB, HTML, LaTeX (.tex, с изображениями в архиве .zip), Markdown, Jupyter (.ipynb), Typst (.typ), MathML (.mml), обычный текст и RTF — из меню «Экспорт». Презентацию Beamer можно также экспортировать в PowerPoint (.pptx).</p>
 
 <h3>Как нарисовать график или диаграмму?</h3>
 <p>Для кривых (y = f(x), параметрических, полярных или по списку точек) выберите Вставить → График, а для столбчатых, линейных и круговых диаграмм по таблице, которую вы вводите или вставляете из электронной таблицы, — Вставить → Диаграмма. Формулы можно писать в LaTeX (<code>\frac{1}{x}</code>, <code>\sin^2 x</code>) или в стиле калькулятора (<code>sin(x)^2</code>). Если вычисление занимает много времени, нажмите «Отменить».</p>
@@ -73,7 +82,7 @@
 <p>Выделите текст и выберите «Объяснить» или откройте «Спросить ИИ» на панели инструментов документа, чтобы спросить обо всём документе или проекте, текстом или голосом. Ответы даёт Apple Intelligence на вашем устройстве. Нужно устройство с включённым Apple Intelligence; без него «Объяснить» может передать ваш вопрос другому ассистенту по вашему выбору. См. <a href="../help/ai.html">«Объяснить» и «Спросить ИИ»</a>.</p>
 
 <h3>Как открыть документ с GitHub?</h3>
-<p>На iPhone и iPad нажмите Ещё… → Открыть онлайн-репозиторий на стартовом экране; на Mac выберите «Файл» → «Открыть онлайн-репозиторий…». Вставьте ссылку на публичный репозиторий на GitHub, GitLab, Codeberg или другом сервере Gitea или Forgejo, на Bitbucket или Azure DevOps. Чтобы читать проект целиком, например библиотеку Lean, используйте Открыть проект → Загрузить репозиторий. См. <a href="../help/repositories.html">Онлайн-репозитории</a>.</p>
+<p>На iPhone и iPad нажмите Открыть… → Открыть онлайн-репозиторий на стартовом экране; на Mac выберите «Файл» → «Открыть онлайн-репозиторий…». Вставьте ссылку на публичный репозиторий на GitHub, GitLab, Codeberg или другом сервере Gitea или Forgejo, на Bitbucket или Azure DevOps. Чтобы читать проект целиком, например библиотеку Lean, используйте Открыть проект → Загрузить репозиторий. См. <a href="../help/repositories.html">Онлайн-репозитории</a>.</p>
 
 <h3>Как читать статью с arXiv или новые статьи дня?</h3>
 <p>Откройте выбор проекта (Открыть… → Открыть проект на стартовом экране iPhone и iPad; «Файл» → «Открыть проект…» на Mac). В разделе «Статья с arXiv» введите идентификатор статьи и нажмите «Загрузить исходник» либо откройте «Новинки arXiv», выберите область и нажмите статью, чтобы открыть её PDF или исходный код LaTeX как документ. См. <a href="../help/arxiv.html">Статьи с arXiv</a>.</p>
@@ -85,7 +94,7 @@
 <p>Откройте формулу и нажмите «Копировать MathML», затем вставьте её как уравнение в Word, Pages, Keynote или веб-редактор. Чтобы перенести формулу в Linx Editor, скопируйте её как MathML (из Wikipedia, страницы с MathJax или Word) и выберите Вставить → Вставить как формулу. См. <a href="../help/formulas.html">Формулы</a>.</p>
 
 <h3>Уведомление вверху документа мешает</h3>
-<p>Любое уведомление можно закрыть кнопкой закрытия. Закрытие не убирает то, что оно предлагало: «Показать исходный код» для документа, прочитанного из LaTeX, остаётся в меню ⋯, а «Редактировать как документ» для PDF — на панели инструментов.</p>
+<p>Любое уведомление можно закрыть кнопкой закрытия. Закрытие не убирает то, что оно предлагало: «Показать исходный код» для документа, прочитанного из LaTeX, остаётся в меню ⋯, а «Открыть как» для PDF — на панели инструментов.</p>
 
 <h3>Где находятся Настройки?</h3>
 <p>На iPad — кнопка с шестерёнкой на панели инструментов документа; на iPhone — кнопка «Ещё» → меню «Экспорт» → «Настройки»; на Mac — Linx Editor → «Настройки».</p>
@@ -97,7 +106,7 @@
 <p>Linx Editor использует язык вашего устройства. Чтобы выбрать другой, откройте Настройки → Язык в Linx Editor; он вступит в силу при следующем запуске приложения.</p>
 
 <footer>
-  <nav class="langs" aria-label="Язык"><a href="../support.html" lang="en" hreflang="en">English</a><a href="../es/support.html" lang="es" hreflang="es">Español</a><a href="../fr/support.html" lang="fr" hreflang="fr">Français</a><a href="../de/support.html" lang="de" hreflang="de">Deutsch</a><a href="../it/support.html" lang="it" hreflang="it">Italiano</a><a href="../pt/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pl/support.html" lang="pl" hreflang="pl">Polski</a><span lang="ru" aria-current="true">Русский</span><a href="../uk/support.html" lang="uk" hreflang="uk">Українська</a><a href="../tr/support.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zh-Hans/support.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/support.html" lang="ko" hreflang="ko">한국어</a></nav>
+  <nav class="langs" aria-label="Язык"><a href="../support.html" lang="en" hreflang="en">English</a><a href="../es/support.html" lang="es" hreflang="es">Español</a><a href="../fr/support.html" lang="fr" hreflang="fr">Français</a><a href="../de/support.html" lang="de" hreflang="de">Deutsch</a><a href="../it/support.html" lang="it" hreflang="it">Italiano</a><a href="../pt/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pl/support.html" lang="pl" hreflang="pl">Polski</a><span lang="ru" aria-current="true">Русский</span><a href="../uk/support.html" lang="uk" hreflang="uk">Українська</a><a href="../tr/support.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zh-Hans/support.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/support.html" lang="ko" hreflang="ko">한국어</a><a href="../nl/support.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/support.html" lang="sv" hreflang="sv">Svenska</a><a href="../cs/support.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/support.html" lang="hu" hreflang="hu">Magyar</a><a href="../ro/support.html" lang="ro" hreflang="ro">Română</a><a href="../el/support.html" lang="el" hreflang="el">Ελληνικά</a><a href="../he/support.html" lang="he" hreflang="he">עברית</a><a href="../ar/support.html" lang="ar" hreflang="ar">العربية</a><a href="../hi/support.html" lang="hi" hreflang="hi">हिन्दी</a></nav>
   <p><a href="./">Главная</a> · <a href="privacy.html">Политика конфиденциальности</a></p>
 </footer>
 </main>

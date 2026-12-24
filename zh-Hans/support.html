@@ -19,6 +19,15 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://sorathss.github.io/linx-editor/zh-Hans/support.html">
 <link rel="alternate" hreflang="ja" href="https://sorathss.github.io/linx-editor/ja/support.html">
 <link rel="alternate" hreflang="ko" href="https://sorathss.github.io/linx-editor/ko/support.html">
+<link rel="alternate" hreflang="nl" href="https://sorathss.github.io/linx-editor/nl/support.html">
+<link rel="alternate" hreflang="sv" href="https://sorathss.github.io/linx-editor/sv/support.html">
+<link rel="alternate" hreflang="cs" href="https://sorathss.github.io/linx-editor/cs/support.html">
+<link rel="alternate" hreflang="hu" href="https://sorathss.github.io/linx-editor/hu/support.html">
+<link rel="alternate" hreflang="ro" href="https://sorathss.github.io/linx-editor/ro/support.html">
+<link rel="alternate" hreflang="el" href="https://sorathss.github.io/linx-editor/el/support.html">
+<link rel="alternate" hreflang="he" href="https://sorathss.github.io/linx-editor/he/support.html">
+<link rel="alternate" hreflang="ar" href="https://sorathss.github.io/linx-editor/ar/support.html">
+<link rel="alternate" hreflang="hi" href="https://sorathss.github.io/linx-editor/hi/support.html">
 <link rel="alternate" hreflang="x-default" href="https://sorathss.github.io/linx-editor/support.html">
 <link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
@@ -35,7 +44,7 @@
 <p class="lead">欢迎提出问题、反馈故障或提出建议。</p>
 
 <h2 id="help">帮助</h2>
-<p><a href="../help/">Linx Editor 帮助</a>介绍了如何写作、排版、导出和阅读文稿。App 内置了同样的帮助，无需联网即可使用：“设置” → Linx Editor 帮助；Mac 上为“帮助” → Linx Editor 帮助（⌘?）；iPhone 和 iPad 上为起始画面的“更多…” → Linx Editor 帮助。</p>
+<p><a href="../help/">Linx Editor 帮助</a>介绍了如何写作、排版、导出和阅读文稿。App 内置了同样的帮助，无需联网即可使用：“设置” → Linx Editor 帮助；Mac 上为“帮助” → Linx Editor 帮助（⌘?）；iPhone 和 iPad 上为起始画面的“打开…” → Linx Editor 帮助。</p>
 <p class="muted">在线帮助为英文。App 内置的帮助使用你的语言。</p>
 
 <h2>联系我们</h2>
@@ -61,10 +70,10 @@
 <p>打开文稿时，Linx Editor 只获得对该文件的访问权限。当预览请求访问文稿所在的文件夹时，请允许一次，Linx Editor 会记住这一选择。EPS 和 PostScript 图片无法在设备上排版，请先转换为 PDF 或 PNG。</p>
 
 <h3>可以打开哪些文件？</h3>
-<p>LyX 1.2 到 2.6 的 LyX 文稿（.lyx）、LaTeX（.tex，作为文稿或源代码）、Word（.docx）、OpenDocument（.odt）、EPUB 图书、PDF（查看，或用“作为文稿编辑”转换为文稿）、Markdown（.md）、Lean 文件和项目、MathML（.mml）、纯文本和 RTF。LyX 文稿默认按 LyX 2.5 格式存储（“设置” → “存储”）。导入的文件不会被修改；要保留你的编辑，请存储一份 LyX 副本。</p>
+<p>LyX 1.2 到 2.6 的 LyX 文稿（.lyx）、LaTeX（.tex，作为文稿或源代码）、Word（.docx）、PowerPoint（.pptx）、OpenDocument（.odt）、EPUB 图书、PDF（查看，或用“作为 LyX 文稿打开”或“作为 Word 文稿打开”转换为文稿）、Markdown（.md）、Jupyter（.ipynb）、Typst（.typ）、Lean 文件和项目、MathML（.mml）、纯文本和 RTF。LyX 文稿默认按 LyX 2.5 格式存储（“设置” → “存储”）。对于 LyX、Markdown 和 MathML 文件，在“页面布局”中编辑的 Word 和 OpenDocument 文件，以及以“纯文本”编辑的任何文本文件，你的编辑会直接存储在文件本身中。在 LyX 模式中，Markdown 和 MathML 文件会被重新写入，因此其文本可能会改变。其他文件（例如 PDF、EPUB 图书或 LyX 模式中的 Word 文件）不会被修改；要保留你的编辑，请存储一份 LyX 或 Word 文稿副本。</p>
 
 <h3>可以导出哪些格式？</h3>
-<p>通过“导出”菜单，可导出 PDF、Word（.docx，含可编辑公式）、OpenDocument（.odt）、EPUB、HTML、LaTeX（.tex，图片放在 .zip 中）、Markdown、MathML（.mml）、纯文本和 RTF。</p>
+<p>通过“导出”菜单，可导出 PDF、Word（.docx，含可编辑公式）、OpenDocument（.odt）、EPUB、HTML、LaTeX（.tex，图片放在 .zip 中）、Markdown、Jupyter（.ipynb）、Typst（.typ）、MathML（.mml）、纯文本和 RTF。Beamer 演示文稿还可导出为 PowerPoint（.pptx）。</p>
 
 <h3>如何绘制函数图或图表？</h3>
 <p>用“插入” → “函数图”绘制曲线（y = f(x)、参数方程、极坐标，或一组点），用“插入” → “图表”为你输入或从电子表格粘贴的表格生成条形图、折线图和饼图。公式可以用 LaTeX 书写（<code>\frac{1}{x}</code>、<code>\sin^2 x</code>），也可以用计算器的写法（<code>sin(x)^2</code>）。如果计算耗时过长，请轻点“取消”。</p>
@@ -73,7 +82,7 @@
 <p>选择文字并选取“解释”，或在文稿的工具栏中打开“询问 AI”，通过输入或语音询问整份文稿或整个项目。回答来自你设备上的 Apple Intelligence。这需要已开启 Apple Intelligence 的设备；如果没有，“解释”可以把你的问题交给你选择的其他助手。请参阅<a href="../help/ai.html">用 AI 解释和询问 AI</a>。这些功能不在中国大陆的 App Store 提供。</p>
 
 <h3>如何打开 GitHub 上的文稿？</h3>
-<p>在 iPhone 和 iPad 上，轻点起始画面的“更多…” → “打开在线仓库”；在 Mac 上，选取“文件” → “打开在线仓库…”。粘贴 GitHub、GitLab、Codeberg 或其他 Gitea 或 Forgejo 服务器、Bitbucket 或 Azure DevOps 上公开仓库的链接。要阅读整个项目（例如一个 Lean 库），请使用“打开项目” → “下载仓库”。请参阅<a href="../help/repositories.html">在线仓库</a>。</p>
+<p>在 iPhone 和 iPad 上，轻点起始画面的“打开…” → “打开在线仓库”；在 Mac 上，选取“文件” → “打开在线仓库…”。粘贴 GitHub、GitLab、Codeberg 或其他 Gitea 或 Forgejo 服务器、Bitbucket 或 Azure DevOps 上公开仓库的链接。要阅读整个项目（例如一个 Lean 库），请使用“打开项目” → “下载仓库”。请参阅<a href="../help/repositories.html">在线仓库</a>。</p>
 
 <h3>如何阅读 arXiv 论文或当天的新论文？</h3>
 <p>打开项目选取器（iPhone 和 iPad 上为起始画面的“打开…” → “打开项目”；Mac 上为“文件” → “打开项目…”）。在“arXiv 论文”下输入论文的 ID 并轻点“下载源文件”，或打开“arXiv 新论文”，选择一个领域并轻点某篇论文，即可打开它的 PDF，或将其 LaTeX 源文件作为文稿打开。请参阅<a href="../help/arxiv.html">arXiv 论文</a>。</p>
@@ -85,7 +94,7 @@
 <p>打开公式并轻点“拷贝 MathML”，然后粘贴到 Word、Pages、Keynote 或网页编辑器中，即成为公式。要导入公式，请将它拷贝为 MathML（来自 Wikipedia、MathJax 页面或 Word），然后选取“插入” → “粘贴为公式”。请参阅<a href="../help/formulas.html">公式</a>。</p>
 
 <h3>文稿顶部的提示挡住了内容</h3>
-<p>每条提示都可以用它的关闭按钮关闭。关闭提示不会移除它所提供的功能：对于从 LaTeX 读取的文稿，“显示源代码”仍在 ⋯ 菜单中；对于 PDF，“作为文稿编辑”在工具栏中。</p>
+<p>每条提示都可以用它的关闭按钮关闭。关闭提示不会移除它所提供的功能：对于从 LaTeX 读取的文稿，“显示源代码”仍在 ⋯ 菜单中；对于 PDF，“打开为”在工具栏中。</p>
 
 <h3>“设置”在哪里？</h3>
 <p>在 iPad 上，位于文稿工具栏中的齿轮按钮；在 iPhone 上，轻点“更多”按钮 → “导出”菜单 → “设置”；在 Mac 上，选取 Linx Editor → “设置”。</p>
@@ -97,7 +106,7 @@
 <p>Linx Editor 使用你设备的语言。要选择其他语言，请在 Linx Editor 中打开“设置” → “语言”；更改会在下次启动 App 时生效。</p>
 
 <footer>
-  <nav class="langs" aria-label="语言"><a href="../support.html" lang="en" hreflang="en">English</a><a href="../es/support.html" lang="es" hreflang="es">Español</a><a href="../fr/support.html" lang="fr" hreflang="fr">Français</a><a href="../de/support.html" lang="de" hreflang="de">Deutsch</a><a href="../it/support.html" lang="it" hreflang="it">Italiano</a><a href="../pt/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pl/support.html" lang="pl" hreflang="pl">Polski</a><a href="../ru/support.html" lang="ru" hreflang="ru">Русский</a><a href="../uk/support.html" lang="uk" hreflang="uk">Українська</a><a href="../tr/support.html" lang="tr" hreflang="tr">Türkçe</a><span lang="zh-Hans" aria-current="true">简体中文</span><a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/support.html" lang="ko" hreflang="ko">한국어</a></nav>
+  <nav class="langs" aria-label="语言"><a href="../support.html" lang="en" hreflang="en">English</a><a href="../es/support.html" lang="es" hreflang="es">Español</a><a href="../fr/support.html" lang="fr" hreflang="fr">Français</a><a href="../de/support.html" lang="de" hreflang="de">Deutsch</a><a href="../it/support.html" lang="it" hreflang="it">Italiano</a><a href="../pt/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pl/support.html" lang="pl" hreflang="pl">Polski</a><a href="../ru/support.html" lang="ru" hreflang="ru">Русский</a><a href="../uk/support.html" lang="uk" hreflang="uk">Українська</a><a href="../tr/support.html" lang="tr" hreflang="tr">Türkçe</a><span lang="zh-Hans" aria-current="true">简体中文</span><a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/support.html" lang="ko" hreflang="ko">한국어</a><a href="../nl/support.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/support.html" lang="sv" hreflang="sv">Svenska</a><a href="../cs/support.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/support.html" lang="hu" hreflang="hu">Magyar</a><a href="../ro/support.html" lang="ro" hreflang="ro">Română</a><a href="../el/support.html" lang="el" hreflang="el">Ελληνικά</a><a href="../he/support.html" lang="he" hreflang="he">עברית</a><a href="../ar/support.html" lang="ar" hreflang="ar">العربية</a><a href="../hi/support.html" lang="hi" hreflang="hi">हिन्दी</a></nav>
   <p><a href="./">首页</a> · <a href="privacy.html">隐私政策</a></p>
 </footer>
 </main>
