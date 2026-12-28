@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Як зробити робочий аркуш із математики в Linx Editor</title>
+<meta name="description" content="Короткий посібник для вчителів: робочий аркуш із формулами, графіком, місцем для відповідей і розв’язаннями на iPad, iPhone або Mac.">
+<link rel="canonical" href="https://sorathss.github.io/linx-editor/uk/teachers.html">
+<link rel="alternate" hreflang="en" href="https://sorathss.github.io/linx-editor/teachers.html">
+<link rel="alternate" hreflang="es" href="https://sorathss.github.io/linx-editor/es/teachers.html">
+<link rel="alternate" hreflang="fr" href="https://sorathss.github.io/linx-editor/fr/teachers.html">
+<link rel="alternate" hreflang="de" href="https://sorathss.github.io/linx-editor/de/teachers.html">
+<link rel="alternate" hreflang="it" href="https://sorathss.github.io/linx-editor/it/teachers.html">
+<link rel="alternate" hreflang="pt-BR" href="https://sorathss.github.io/linx-editor/pt/teachers.html">
+<link rel="alternate" hreflang="pl" href="https://sorathss.github.io/linx-editor/pl/teachers.html">
+<link rel="alternate" hreflang="ru" href="https://sorathss.github.io/linx-editor/ru/teachers.html">
+<link rel="alternate" hreflang="uk" href="https://sorathss.github.io/linx-editor/uk/teachers.html">
+<link rel="alternate" hreflang="tr" href="https://sorathss.github.io/linx-editor/tr/teachers.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://sorathss.github.io/linx-editor/zh-Hans/teachers.html">
+<link rel="alternate" hreflang="ja" href="https://sorathss.github.io/linx-editor/ja/teachers.html">
+<link rel="alternate" hreflang="ko" href="https://sorathss.github.io/linx-editor/ko/teachers.html">
+<link rel="alternate" hreflang="nl" href="https://sorathss.github.io/linx-editor/nl/teachers.html">
+<link rel="alternate" hreflang="sv" href="https://sorathss.github.io/linx-editor/sv/teachers.html">
+<link rel="alternate" hreflang="cs" href="https://sorathss.github.io/linx-editor/cs/teachers.html">
+<link rel="alternate" hreflang="hu" href="https://sorathss.github.io/linx-editor/hu/teachers.html">
+<link rel="alternate" hreflang="ro" href="https://sorathss.github.io/linx-editor/ro/teachers.html">
+<link rel="alternate" hreflang="el" href="https://sorathss.github.io/linx-editor/el/teachers.html">
+<link rel="alternate" hreflang="he" href="https://sorathss.github.io/linx-editor/he/teachers.html">
+<link rel="alternate" hreflang="ar" href="https://sorathss.github.io/linx-editor/ar/teachers.html">
+<link rel="alternate" hreflang="hi" href="https://sorathss.github.io/linx-editor/hi/teachers.html">
+<link rel="alternate" hreflang="x-default" href="https://sorathss.github.io/linx-editor/teachers.html">
+<link rel="icon" href="../linx-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<header class="site">
+  <img src="../linx-logo.svg" alt="">
+  <a href="./">Linx Editor</a>
+  <nav><a href="./">Головна</a><a href="../help/" hreflang="en">Довідка <span class="tag" lang="en">EN</span></a><a href="support.html">Підтримка</a><a href="privacy.html">Конфіденційність</a></nav>
+</header>
+
+<div class="guide">
+<h1>Як зробити робочий аркуш із математики в Linx Editor</h1>
+<p><em>Короткий посібник для вчителів. Кроки описано для iPad. Чим відрізняються iPhone і Mac, сказано наприкінці.</em></p>
+<p>Тут ви зробите й надрукуєте робочий аркуш: три вправи, формули, графік, місце для відповідей і сторінка з розв’язаннями. Знати LaTeX не потрібно, інтернет теж не знадобиться.</p>
+<p><em>На малюнках застосунок показано англійською мовою. Зразок робочого аркуша теж англійською.</em></p>
+<p>Потрібен Linx Editor версії 1.0.2 або новішої. У версії 1.0.3 є коротший шлях, із готовим робочим аркушем: див. <a href="#шаблон-робочий-аркуш-потрібна-версія-103">Шаблон «Робочий аркуш»</a>.</p>
+
+<h2 id="1-створіть-документ">1. Створіть документ</h2>
+<ol>
+  <li>Відкрийте Linx Editor і торкніться <strong>Створити документ</strong>.</li>
+  <li>Торкніться <strong>Документ LyX</strong>. Відкриється порожній документ, у якому можна відразу писати.</li>
+  <li>Торкніться маленької стрілки поруч із назвою <strong>Без назви</strong> вгорі, потім <strong>Перейменувати</strong>. Введіть назву, наприклад <code>Квадратична функція</code>, і натисніть Return.</li>
+</ol>
+<p>Застосунок сам зберігає вашу роботу.</p>
+
+<h2 id="2-напишіть-заголовок-і-першу-вправу">2. Напишіть заголовок і першу вправу</h2>
+<p>Документ складається з абзаців. Абзац, у якому ви пишете, обведено синьою рамкою. Ось кнопки, які вам знадобляться, — вони вгорі екрана:</p>
+<div class="figure"><img src="../teachers/images/01-toolbar.png" width="600" height="46" alt="Кнопки вгорі екрана"></div>
+<ul>
+  <li><strong>¶</strong> задає <em>стиль</em> абзацу, наприклад заголовок або вправа з номером.</li>
+  <li><strong>Квадрат із плюсом</strong> — це кнопка <strong>Вставити</strong>: формули, графіки, зображення та багато іншого.</li>
+  <li><strong>Три крапки</strong> в кінці відкривають усе інше, наприклад друк.</li>
+</ul>
+<p>Тепер пишіть:</p>
+<ol>
+  <li>Торкніться синьої рамки й введіть заголовок: <code>Квадратична функція</code></li>
+  <li>Торкніться <strong>¶</strong> і виберіть <strong>Підрозділ*</strong>. (Зірочка означає, що заголовок буде без номера.)</li>
+  <li>Натисніть Return. Почнеться новий абзац.</li>
+  <li>Торкніться <strong>¶</strong> і виберіть <strong>Нумерований список</strong>. Це стиль для вправ із номерами.</li>
+  <li>Введіть <code>Розв’яжіть рівняння</code> і пробіл.</li>
+</ol>
+
+<h2 id="3-вставте-формулу">3. Вставте формулу</h2>
+<ol>
+  <li>Торкніться <strong>Вставити</strong> (квадрат із плюсом), потім <strong>Формула</strong>. Відкриється редактор формул. У ньому вже стоїть <em>x</em>: просто вводьте формулу, і вона його замінить.</li>
+  <li>Введіть <code>x^2 - 5x + 6 = 0</code>. У розділі <strong>Перегляд</strong> видно, який вигляд формула матиме на папері.</li>
+  <li>Торкніться <strong>Готово</strong>.</li>
+</ol>
+<p>Формули пишуться майже так само, як вимовляються. <code>^</code> означає «у степені», а <code>_</code> ставить маленьку цифру внизу, як у <code>x_1</code>.</p>
+<p><strong>Для дробів і коренів</strong> є шаблони:</p>
+<ol>
+  <li>Натисніть Return, щоб почати вправу 2, і введіть <code>Обчисліть</code> і пробіл.</li>
+  <li>Торкніться <strong>Вставити</strong>, потім <strong>Формула</strong>. Видаліть <em>x</em>.</li>
+  <li>Торкніться <strong>Шаблони</strong>, потім дробу.</li>
+  <li>Введіть <code>1</code>, торкніться <strong>Наступне поле</strong> і введіть <code>2 + 3</code>. Торкніться <strong>Готово</strong>.</li>
+</ol>
+<div class="figure"><img src="../teachers/images/02-formula.png" width="500" height="503" alt="Редактор формул із шаблонами"></div>
+<p><strong>Формулу можна написати й від руки:</strong> у редакторі формул торкніться <strong>Малювати</strong> і пишіть пальцем або Apple Pencil. Над написаним застосунок покаже, що він розпізнав. Торкніться правильного варіанта, і він з’явиться у формулі.</p>
+<p>Щоб згодом змінити формулу, торкніться абзацу. Над синьою рамкою з’явиться кнопка з цією формулою: торкніться її.</p>
+
+<h2 id="4-побудуйте-графік">4. Побудуйте графік</h2>
+<ol>
+  <li>Натисніть Return, щоб почати вправу 3, і введіть <code>Знайдіть нулі функції за графіком.</code></li>
+  <li>Торкніться <strong>Вставити</strong>, потім <strong>Графік</strong>.</li>
+  <li>У розділі <strong>Крива 1</strong> торкніться рядка під <em>y =</em>, видаліть те, що там стоїть, і введіть <code>x^2 - 2x - 3</code></li>
+  <li>Прокрутіть униз до розділу <strong>Осі</strong>. У рядку <em>x</em> змініть перше число на <code>-2</code>, а друге на <code>4</code>.</li>
+  <li>Торкніться <strong>Готово</strong>. Графік з’явиться під вправою.</li>
+</ol>
+<div class="figure"><img src="../teachers/images/03-graph.png" width="500" height="524" alt="Редактор графіків"></div>
+<p>Щоб згодом змінити графік, торкніться його. У меню <strong>Вставити</strong> є також <strong>Схема</strong> для дерев і блок-схем та <strong>Малюнок</strong> для ескізу від руки.</p>
+
+<h2 id="5-подивіться-на-сторінку">5. Подивіться на сторінку</h2>
+<p>Торкніться кнопки з <strong>двома колонками</strong> вгорі праворуч (<strong>Редактор і попередній перегляд</strong>). Ліворуч ви пишете, а праворуч бачите сторінку такою, якою вона буде на папері.</p>
+<p>Розмір паперу задають один раз для кожного документа:</p>
+<ol>
+  <li>Торкніться <strong>трьох крапок</strong>, потім <strong>Параметри документа</strong>.</li>
+  <li>Прокрутіть униз до розділу <strong>Сторінка</strong>. У рядку <strong>Розмір паперу</strong> виберіть <strong>A4</strong>.</li>
+  <li>Торкніться <strong>Готово</strong>.</li>
+</ol>
+<p><em>Коли жоден абзац не обведено синьою рамкою, «Параметри документа» — це окрема кнопка вгорі екрана: сторінка з маленькою шестернею.</em></p>
+
+<h2 id="6-залиште-місце-для-відповідей">6. Залиште місце для відповідей</h2>
+<ol>
+  <li>Торкніться кінця рядка у вправі 1.</li>
+  <li>Торкніться <strong>Вставити</strong>, прокрутіть униз і виберіть <strong>Код TeX</strong>.</li>
+  <li>Торкніться білого поля й введіть <code>\vspace{4cm}</code></li>
+  <li>Торкніться <strong>Готово</strong>.</li>
+</ol>
+<p>Під вправою залишиться 4 см порожнього місця. У редакторі видно лише <code>[TeX]</code>, а саме місце видно в попередньому перегляді.</p>
+<div class="figure"><img src="../teachers/images/04-editor-and-preview.png" width="600" height="651" alt="Ліворуч редактор, праворуч сторінка з місцем для відповіді"></div>
+
+<h2 id="7-додайте-розвязання-на-окремій-сторінці">7. Додайте розв’язання на окремій сторінці</h2>
+<ol>
+  <li>Торкніться порожнього місця під останнім абзацом. Почнеться новий абзац.</li>
+  <li>Торкніться <strong>Вставити</strong>, прокрутіть униз і виберіть <strong>Нова сторінка</strong>. Натисніть Return.</li>
+  <li>Введіть <code>Розв’язання</code>, торкніться <strong>¶</strong> і виберіть <strong>Підрозділ*</strong>. Натисніть Return.</li>
+  <li>Торкніться <strong>¶</strong> і виберіть <strong>Нумерований список</strong>. Напишіть розв’язання кожної вправи й після кожного натискайте Return.</li>
+</ol>
+
+<h2 id="8-надрукуйте-або-надішліть-pdf">8. Надрукуйте або надішліть PDF</h2>
+<ol>
+  <li>Торкніться <strong>трьох крапок</strong>, потім <strong>Експортувати</strong>, потім <strong>Друкувати…</strong></li>
+  <li>Учням розв’язання не потрібні: торкніться <strong>Сторінки</strong> і зробіть останньою ту сторінку, що стоїть перед розв’язаннями.</li>
+  <li>Поверніться назад за допомогою стрілки, виберіть <strong>Принтер</strong> і <strong>Кількість копій</strong> та торкніться кнопки принтера вгорі праворуч.</li>
+</ol>
+<div class="figure"><img src="../teachers/images/05-print.png" width="450" height="366" alt="Друкується лише сторінка 1. Сторінка з розв’язаннями сіра."></div>
+<p>Якщо потрібен файл, виберіть у тому самому меню <strong>Експортувати PDF…</strong>, укажіть місце й торкніться <strong>Зберегти</strong>. У PDF потрапляють усі сторінки, <em>і розв’язання теж</em>.</p>
+
+<h2 id="шаблон-робочий-аркуш-потрібна-версія-103">Шаблон «Робочий аркуш» (потрібна версія 1.0.3)</h2>
+<aside class="note"><p><strong>У версії 1.0.2 цього немає.</strong> Для всього, що описано в цьому розділі, потрібен Linx Editor 1.0.3 або новіший.</p></aside>
+<p>Шаблон — це готовий робочий аркуш: рядок для імені, класу й дати, вправи з номерами, місце для відповідей і розв’язання, які можна показати або сховати одним перемикачем.</p>
+<p><strong>Як почати:</strong> торкніться <strong>Створити документ</strong>, потім <strong>Документ LyX</strong>. Під словами <em>Або почніть із шаблону</em> торкніться <strong>Робочий аркуш</strong>. Замініть заголовок і вправи своїми.</p>
+<div class="figure"><img src="../teachers/images/06-template.png" width="350" height="396" alt="Шаблони в новому документі"></div>
+<p><strong>Додати вправу:</strong> торкніться будь-якого абзацу попередньої вправи, потім виберіть <strong>Вставити ▸ Вправа</strong>. Номери зміняться самі.</p>
+<p><strong>Змінити місце для відповіді або написати розв’язання:</strong> під кожною вправою є сірий рядок <code>[місце для відповіді][розв’язання]</code>. Торкніться його. Над ним з’являться дві кнопки:</p>
+<ul>
+  <li><strong>Місце для відповіді</strong>: збільште або зменште місце кнопками <strong>−</strong> і <strong>+</strong>, потім торкніться <strong>Готово</strong>.</li>
+  <li><strong>Розв’язання</strong>: напишіть розв’язання, потім торкніться <strong>Готово</strong>. Формули й графіки додає кнопка <strong>Вставити</strong>. Щоб змінити формулу, яка вже є, торкніться її в розділі <strong>Усередині</strong>.</li>
+</ul>
+<div class="figure"><img src="../teachers/images/07-solution.png" width="500" height="393" alt="Так пишуть розв’язання"></div>
+<p><strong>Показати або сховати розв’язання:</strong> для цього є перемикач <strong>Показувати розв’язання</strong> на початку документа. Він діє на попередній перегляд, друк та експорт.</p>
+<div class="figure"><img src="../teachers/images/08-switch.png" width="450" height="212" alt="Перемикач на початку робочого аркуша"></div>
+<ul>
+  <li><strong>Вимк.</strong> — під вправами місце для відповідей. Цей варіант надрукуйте для учнів.</li>
+  <li><strong>Увімк.</strong> — під вправами стоять розв’язання. Цей варіант надрукуйте для себе. Під час експорту в PDF до назви файлу додається <code>-Розв’язання</code>, щоб ви не переплутали файли.</li>
+</ul>
+<div class="figure pair"><img src="../teachers/images/09-pupils.png" width="450" height="631" alt="Надруковано без розв’язань"> <img src="../teachers/images/10-solutions.png" width="450" height="631" alt="Надруковано з розв’язаннями"></div>
+<p><em>Сторінка 1 зразка: перемикач «Показувати розв’язання» вимкнено й увімкнено.</em></p>
+<p><strong>Якщо робочий аркуш у вас уже є:</strong> торкніться вправи, потім виберіть <strong>Вставити ▸ Місце для відповіді</strong> або <strong>Вставити ▸ Розв’язання</strong>. Щойно в документі з’явиться одне з них, з’явиться і перемикач <strong>Показувати розв’язання</strong>.</p>
+<p>Файл <code>Sample Worksheet.lyx</code>, який додається до цього посібника, зроблено за цим шаблоном. У ньому є рівняння, графік, дерево ймовірностей і текстова задача.</p>
+
+<h2 id="на-iphone">На iPhone</h2>
+<p>Екран менший, тому більше команд сховано за <strong>трьома крапками</strong>:</p>
+<table>
+<tr><th>Дія</th><th>На iPhone</th></tr>
+<tr><td>Вибрати стиль (¶)</td><td>три крапки ▸ <strong>Абзац</strong> ▸ <strong>Стиль</strong></td></tr>
+<tr><td>Вставити</td><td>три крапки ▸ <strong>Абзац</strong> ▸ <strong>Вставити</strong></td></tr>
+<tr><td>Подивитися на сторінку</td><td>три крапки ▸ <strong>Перегляд</strong>; назад — кнопкою з олівцем</td></tr>
+<tr><td>Розмір паперу</td><td>три крапки ▸ <strong>Експортувати</strong> ▸ <strong>Параметри документа…</strong></td></tr>
+<tr><td>Друк, експорт</td><td>три крапки ▸ <strong>Експортувати</strong></td></tr>
+</table>
+<p>Меню не вміщуються на екран повністю: прокручуйте їх.</p>
+
+<h2 id="на-mac">На Mac</h2>
+<table>
+<tr><th>Дія</th><th>На Mac</th></tr>
+<tr><td>Створити документ</td><td><strong>Файл ▸ Створити</strong></td></tr>
+<tr><td>Вибрати стиль (¶)</td><td>меню стилів на панелі інструментів або меню <strong>Абзац</strong></td></tr>
+<tr><td>Вставлення, параметри документа</td><td>на панелі інструментів</td></tr>
+<tr><td>Подивитися на сторінку</td><td><strong>Перегляд ▸ Редактор і попередній перегляд</strong></td></tr>
+<tr><td>Надрукувати</td><td><strong>Файл ▸ Друкувати…</strong></td></tr>
+<tr><td>Зберегти</td><td><strong>Файл ▸ Зберегти</strong></td></tr>
+<tr><td>Шаблон робочого аркуша (потрібна версія 1.0.3)</td><td><strong>Файл ▸ Новий із шаблону ▸ Робочий аркуш</strong> або під першим абзацом нового документа</td></tr>
+</table>
+
+<h2 id="якщо-щось-не-виходить">Якщо щось не виходить</h2>
+<ul>
+  <li><strong>Ви зробили щось помилково:</strong> торкніться <strong>Скасувати дію</strong> — стрілки, що повертає ліворуч.</li>
+  <li><strong>«Цю формулу не вдається зверстати» й оранжевий трикутник:</strong> чогось бракує, часто закривної дужки <code>}</code>. Порівняйте формулу з прикладами вище або почніть знову із шаблону.</li>
+  <li><strong>Вправу розірвано між двома сторінками:</strong> зробіть місце для відповідей над нею трохи більшим або меншим.</li>
+  <li><strong>Ви хочете дізнатися більше:</strong> торкніться <strong>трьох крапок</strong>, потім <strong>Експортувати</strong>. <strong>Довідка Linx Editor</strong> — останній рядок меню.</li>
+</ul>
+
+<h2 id="files">Файли</h2>
+<ul>
+  <li><a href="../teachers/Quick-Start-for-Teachers-uk.pdf">Цей посібник у PDF</a>, для друку</li>
+  <li><a href="../teachers/Sample-Worksheet.lyx">Зразок робочого аркуша</a> (.lyx, англійською), щоб відкрити в Linx Editor</li>
+  <li>Зразок робочого аркуша в PDF: <a href="../teachers/Sample-Worksheet.pdf">для учнів</a> і <a href="../teachers/Sample-Worksheet-Solutions.pdf">з розв’язаннями</a></li>
+</ul>
+</div>
+
+<footer>
+  <nav class="langs" aria-label="Мова"><a href="../teachers.html" lang="en" hreflang="en">English</a><a href="../es/teachers.html" lang="es" hreflang="es">Español</a><a href="../fr/teachers.html" lang="fr" hreflang="fr">Français</a><a href="../de/teachers.html" lang="de" hreflang="de">Deutsch</a><a href="../it/teachers.html" lang="it" hreflang="it">Italiano</a><a href="../pt/teachers.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pl/teachers.html" lang="pl" hreflang="pl">Polski</a><a href="../ru/teachers.html" lang="ru" hreflang="ru">Русский</a><span lang="uk" aria-current="true">Українська</span><a href="../tr/teachers.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zh-Hans/teachers.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../ja/teachers.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/teachers.html" lang="ko" hreflang="ko">한국어</a><a href="../nl/teachers.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/teachers.html" lang="sv" hreflang="sv">Svenska</a><a href="../cs/teachers.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/teachers.html" lang="hu" hreflang="hu">Magyar</a><a href="../ro/teachers.html" lang="ro" hreflang="ro">Română</a><a href="../el/teachers.html" lang="el" hreflang="el">Ελληνικά</a><a href="../he/teachers.html" lang="he" hreflang="he">עברית</a><a href="../ar/teachers.html" lang="ar" hreflang="ar">العربية</a><a href="../hi/teachers.html" lang="hi" hreflang="hi">हिन्दी</a></nav>
+  <p><a href="./">Головна</a> · <a href="support.html">Підтримка</a> · <a href="privacy.html">Політика конфіденційності</a></p>
+  <p>Linx Editor — незалежна програма, написана на основі опублікованої документації формату файлів LyX. Вона не пов’язана з проєктом LyX і не схвалена ним.</p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,895 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{tikz}
+% The parts of an exercise: (a), (b), (c)
+\renewcommand{\theenumi}{\alph{enumi}}
+\renewcommand{\labelenumi}{(\theenumi)}
+\end_preamble
+\use_default_options true
+\begin_modules
+theorems-ams
+\end_modules
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\branch Solutions
+\selected 0
+\filename_suffix 1
+\color #e6f0fc #10233d
+\end_branch
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation skip
+\defskip medskip
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Section*
+Mixed Practice
+\end_layout
+
+\begin_layout Standard
+\noindent
+Name:
+ 
+\begin_inset space \hrulefill{}
+\end_inset
+
+ Class:
+ 
+\begin_inset space \hrulefill{}
+\end_inset
+
+ Date:
+ 
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Exercise
+Solve the equations.
+\end_layout
+
+\begin_deeper
+\begin_layout Enumerate
+\begin_inset Formula $x^{2}-7x+10=0$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $2x^{2}-8=0$
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+\begin_inset Branch Solutions
+inverted 1
+status collapsed
+
+\begin_layout Standard
+\begin_inset VSpace 4.5cm*
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Branch Solutions
+inverted 0
+status collapsed
+
+\begin_layout Solution*
+(a) 
+\begin_inset Formula $(x-2)(x-5)=0$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $x_{1}=2$
+\end_inset
+
+ and 
+\begin_inset Formula $x_{2}=5$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Solution*
+(b) 
+\begin_inset Formula $x^{2}=4$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $x_{1}=2$
+\end_inset
+
+ and 
+\begin_inset Formula $x_{2}=-2$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Exercise
+The graph shows 
+\begin_inset Formula $y=x^{2}-2x-3$
+\end_inset
+
+.
+\end_layout
+
+\begin_deeper
+\begin_layout Standard
+\align center
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+% Linx Editor plot:
+ {"axes":"crossing","categories":[],"categoryLabel":"","curves":[{"color":"#0072b2","formula":"x^2-2x-3","kind":"function","label":"","line":"solid","marks":false,"points":[],"tMax":6.283185307179586,"tMin":0,"xFormula":"","yFormula":""}],"equalAxes":false,"grid":true,"height":6,"kind":"graph","series":[],"valueLabel":"","width":8,"xLabel":"x","xMax":5,"xMin":-3,"yLabel":"y","yMax":6,"yMin":-5}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[x=1cm,y=1cm,font=
+\backslash
+small]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+definecolor{linx1}{RGB}{215,215,215}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+definecolor{linx2}{RGB}{0,114,178}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+definecolor{linx3}{RGB}{60,60,60}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (1,0)--(1,6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (3,0)--(3,6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (5,0)--(5,6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (7,0)--(7,6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (0,0.545)--(8,0.545);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (0,1.636)--(8,1.636);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (0,2.727)--(8,2.727);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (0,3.818)--(8,3.818);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (0,4.909)--(8,4.909);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx1,line width=0.4pt,line join=round] (0,6)--(8,6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx2,line width=1.2pt,line join=round] (0.838,6)--(1.027,5.368)--(1.227,4.741)--(1.427,4.157)--(1.627,3.618)--(1.813,3.154)--(2.013,2.698)--(2.213,2.287)--(2.413,1.919)--(2.6,1.615)--(2.8,1.331)--(3,1.091)--(3.2,0.895)--(3.293,0.818)--(3.4,0.742)--(3.493,0.685)--(3.6,0.633)--(3.693,0.597)--(3.8,0.567)--(3.893,0.552)--(4,0.545)--(4.093,0.55)--(4.187,0.564)--(4.28,0.588)--(4.387,0.627)--(4.48,0.671)--(4.587,0.733)--(4.68,0.798)--(4.787,0.883)--(4.987,1.076)--(5.187,1.314)--(5.387,1.594)--(5.587,1.919)--(5.773,2.261)--(5.973,2.669)--(6.173,3.122)--(6.373,3.618)--(6.573,4.157)--(6.773,4.741)--(6.973,5.368)--(7.162,6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,->,line join=round] (0,2.727)--(8.3,2.727);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,->,line join=round] (3,0)--(3,6.3);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,line join=round] (1,2.647)--(1,2.807);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=north,inner sep=1pt] at (1,2.607) {$-2$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,line join=round] (5,2.647)--(5,2.807);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=north,inner sep=1pt] at (5,2.607) {$2$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,line join=round] (7,2.647)--(7,2.807);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=north,inner sep=1pt] at (7,2.607) {$4$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,line join=round] (2.92,0.545)--(3.08,0.545);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,inner sep=1pt] at (2.88,0.545) {$-4$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,line join=round] (2.92,1.636)--(3.08,1.636);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,inner sep=1pt] at (2.88,1.636) {$-2$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,line join=round] (2.92,3.818)--(3.08,3.818);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,inner sep=1pt] at (2.88,3.818) {$2$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,line join=round] (2.92,4.909)--(3.08,4.909);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,inner sep=1pt] at (2.88,4.909) {$4$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=linx3,line width=0.6pt,line join=round] (2.92,6)--(3.08,6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,inner sep=1pt] at (2.88,6) {$6$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=north east,inner sep=1pt] at (2.9,2.627) {$0$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=west,inner sep=1pt] at (8.35,2.727) {$x$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=south,inner sep=1pt] at (3,6.35) {$y$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Enumerate
+Read the two zeros and the lowest point from the graph.
+\end_layout
+
+\begin_layout Enumerate
+Check the zeros by calculation.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+\begin_inset Branch Solutions
+inverted 1
+status collapsed
+
+\begin_layout Standard
+\begin_inset VSpace 5.5cm*
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Branch Solutions
+inverted 0
+status collapsed
+
+\begin_layout Solution*
+(a) The zeros are 
+\begin_inset Formula $x_{1}=-1$
+\end_inset
+
+ and 
+\begin_inset Formula $x_{2}=3$
+\end_inset
+
+.
+ The lowest point is 
+\begin_inset Formula $(1,-4)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Solution*
+(b) 
+\begin_inset Formula $x^{2}-2x-3=(x+1)(x-3)$
+\end_inset
+
+,
+ which is zero for 
+\begin_inset Formula $x=-1$
+\end_inset
+
+ and 
+\begin_inset Formula $x=3$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Exercise
+A bag holds 3 red and 2 blue balls.
+ You take out two balls,
+ one after the other,
+ and don’t put the first one back.
+\end_layout
+
+\begin_deeper
+\begin_layout Standard
+\align center
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+% Linx Editor diagram:
+ {"arrows":[{"bend":0,"from":1,"head":"none","label":"","line":"solid","swap":true,"to":2},{"bend":0,"from":1,"head":"none","label":"","line":"solid","swap":false,"to":3},{"bend":0,"from":2,"head":"none","label":"","line":"solid","swap":true,"to":4},{"bend":0,"from":2,"head":"none","label":"","line":"solid","swap":false,"to":5},{"bend":0,"from":3,"head":"none","label":"","line":"solid","swap":true,"to":6},{"bend":0,"from":3,"head":"none","label":"","line":"solid","swap":false,"to":7}],"kind":"tree","math":true,"nodes":[{"id":1,"label":"
+\backslash
+
+\backslash
+text{start}","shape":"none","x":1.5,"y":2},{"id":2,"label":"R","shape":"circle","x":0.5,"y":1},{"id":3,"label":"B","shape":"circle","x":2.5,"y":1},{"id":4,"label":"R","shape":"circle","x":0,"y":0},{"id":5,"label":"B","shape":"circle","x":1,"y":0},{"id":6,"label":"R","shape":"circle","x":2,"y":0},{"id":7,"label":"B","shape":"circle","x":3,"y":0}],"spacing":2}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[x=1cm,y=1cm]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[inner sep=3pt] (n1) at (3,4) {$
+\backslash
+text{start}$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n2) at (1,2) {$R$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n3) at (5,2) {$B$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n4) at (0,0) {$R$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n5) at (2,0) {$B$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n6) at (4,0) {$R$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n7) at (6,0) {$B$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n1) -- (n2);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n1) -- (n3);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n2) -- (n4);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n2) -- (n5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n3) -- (n6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n3) -- (n7);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Enumerate
+Write the probabilities on the lines of the tree.
+\end_layout
+
+\begin_layout Enumerate
+How likely is it that both balls have the same colour?
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+\begin_inset Branch Solutions
+inverted 1
+status collapsed
+
+\begin_layout Standard
+\begin_inset VSpace 3cm*
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Branch Solutions
+inverted 0
+status collapsed
+
+\begin_layout Solution*
+(a)
+\end_layout
+
+\begin_layout Solution*
+\align center
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+% Linx Editor diagram:
+ {"arrows":[{"bend":0,"from":1,"head":"none","label":"
+\backslash
+
+\backslash
+frac{3}{5}","line":"solid","swap":true,"to":2},{"bend":0,"from":1,"head":"none","label":"
+\backslash
+
+\backslash
+frac{2}{5}","line":"solid","swap":false,"to":3},{"bend":0,"from":2,"head":"none","label":"
+\backslash
+
+\backslash
+frac{1}{2}","line":"solid","swap":true,"to":4},{"bend":0,"from":2,"head":"none","label":"
+\backslash
+
+\backslash
+frac{1}{2}","line":"solid","swap":false,"to":5},{"bend":0,"from":3,"head":"none","label":"
+\backslash
+
+\backslash
+frac{3}{4}","line":"solid","swap":true,"to":6},{"bend":0,"from":3,"head":"none","label":"
+\backslash
+
+\backslash
+frac{1}{4}","line":"solid","swap":false,"to":7}],"kind":"tree","math":true,"nodes":[{"id":1,"label":"
+\backslash
+
+\backslash
+text{start}","shape":"none","x":1.5,"y":2},{"id":2,"label":"R","shape":"circle","x":0.5,"y":1},{"id":3,"label":"B","shape":"circle","x":2.5,"y":1},{"id":4,"label":"R","shape":"circle","x":0,"y":0},{"id":5,"label":"B","shape":"circle","x":1,"y":0},{"id":6,"label":"R","shape":"circle","x":2,"y":0},{"id":7,"label":"B","shape":"circle","x":3,"y":0}],"spacing":2}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[x=1cm,y=1cm]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[inner sep=3pt] (n1) at (3,4) {$
+\backslash
+text{start}$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n2) at (1,2) {$R$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n3) at (5,2) {$B$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n4) at (0,0) {$R$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n5) at (2,0) {$B$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n6) at (4,0) {$R$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[draw,circle,inner sep=2pt,minimum size=0.7cm] (n7) at (6,0) {$B$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n1) -- node[auto,swap,font=
+\backslash
+footnotesize] {$
+\backslash
+frac{3}{5}$} (n2);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n1) -- node[auto,font=
+\backslash
+footnotesize] {$
+\backslash
+frac{2}{5}$} (n3);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n2) -- node[auto,swap,font=
+\backslash
+footnotesize] {$
+\backslash
+frac{1}{2}$} (n4);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n2) -- node[auto,font=
+\backslash
+footnotesize] {$
+\backslash
+frac{1}{2}$} (n5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n3) -- node[auto,swap,font=
+\backslash
+footnotesize] {$
+\backslash
+frac{3}{4}$} (n6);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[-] (n3) -- node[auto,font=
+\backslash
+footnotesize] {$
+\backslash
+frac{1}{4}$} (n7);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Solution*
+(b) 
+\begin_inset Formula $\frac{3}{5}\cdot\frac{1}{2}+\frac{2}{5}\cdot\frac{1}{4}=\frac{3}{10}+\frac{1}{10}=\frac{2}{5}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Exercise
+A ladder is 5 m long and leans against a wall.
+ Its foot stands 1.4 m from the wall.
+ How high up the wall does it reach?
+\end_layout
+
+\begin_layout Standard
+\begin_inset Branch Solutions
+inverted 1
+status collapsed
+
+\begin_layout Standard
+\begin_inset VSpace 4cm*
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Branch Solutions
+inverted 0
+status collapsed
+
+\begin_layout Solution*
+\begin_inset Formula $\sqrt{5^{2}-1.4^{2}}=\sqrt{23.04}=4.8$
+\end_inset
+
+.
+ The ladder reaches 4.8 m up the wall.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

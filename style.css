@@ -72,6 +72,15 @@ html:lang(ja) body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino S
 html:lang(ko) body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif; word-break: keep-all; }
 html:lang(zh-Hans) body, html:lang(ja) body, html:lang(ar) body, html:lang(hi) body { line-height: 1.7; }
 [dir=rtl] code { direction: ltr; unicode-bidi: isolate; }
+/* The teachers page */
+.guide li { margin: 0.4rem 0; }
+.guide code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; }
+.guide table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+.guide th, .guide td { text-align: start; vertical-align: top; padding: 0.4rem 0; padding-inline-end: 0.75rem; border-bottom: 1px solid var(--rule); }
+.guide .figure { margin: 1.25rem 0; }
+.guide .figure img { display: block; margin: 0 auto; border: 1px solid var(--rule); }
+.guide .pair { display: grid; gap: 0.75rem; grid-template-columns: 1fr 1fr; }
+[dir=rtl] code[dir=rtl] { direction: rtl; }
 @media (max-width: 30rem) {
   header.site { flex-wrap: wrap; }
   nav { margin-inline-start: 0; width: 100%; flex-wrap: wrap; }
